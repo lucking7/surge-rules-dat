@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/ug.json
-# Status: complete; emitted: 371; unsupported: 0
+# Status: complete; emitted: 382; unsupported: 0
 IP-CIDR,102.134.140.0/22,no-resolve
 IP-CIDR,102.134.144.0/21,no-resolve
 IP-CIDR,102.140.208.0/22,no-resolve
@@ -97,7 +97,6 @@ IP-CIDR,136.227.142.116/31,no-resolve
 IP-CIDR,137.63.128.0/17,no-resolve
 IP-CIDR,140.209.238.224/27,no-resolve
 IP-CIDR,140.248.40.198/31,no-resolve
-IP-CIDR,140.248.56.230/32,no-resolve
 IP-CIDR,140.248.57.230/32,no-resolve
 IP-CIDR,140.248.58.230/32,no-resolve
 IP-CIDR,140.248.59.230/32,no-resolve
@@ -147,6 +146,8 @@ IP-CIDR,162.10.8.109/32,no-resolve
 IP-CIDR,162.10.8.110/32,no-resolve
 IP-CIDR,163.116.162.182/32,no-resolve
 IP-CIDR,163.116.162.193/32,no-resolve
+IP-CIDR,163.116.164.100/32,no-resolve
+IP-CIDR,163.116.164.93/32,no-resolve
 IP-CIDR,163.116.167.106/32,no-resolve
 IP-CIDR,163.116.167.98/32,no-resolve
 IP-CIDR,163.116.172.169/32,no-resolve
@@ -242,8 +243,14 @@ IP-CIDR,87.81.249.214/31,no-resolve
 IP-CIDR,87.81.250.214/31,no-resolve
 IP-CIDR,87.81.251.214/31,no-resolve
 IP-CIDR,87.81.253.214/31,no-resolve
+IP-CIDR,87.81.255.218/31,no-resolve
 IP-CIDR,88.202.7.0/24,no-resolve
 IP-CIDR,9.170.86.0/23,no-resolve
+IP-CIDR,90.96.177.194/32,no-resolve
+IP-CIDR,94.192.65.218/31,no-resolve
+IP-CIDR,94.192.67.218/31,no-resolve
+IP-CIDR,94.192.69.218/31,no-resolve
+IP-CIDR,94.192.71.218/31,no-resolve
 IP-CIDR,94.192.73.230/31,no-resolve
 IP-CIDR,94.192.75.230/31,no-resolve
 IP-CIDR,94.192.77.230/31,no-resolve
@@ -316,7 +323,6 @@ IP-CIDR6,2a04:4e41:12d0::/48,no-resolve
 IP-CIDR6,2a04:4e41:132e::/48,no-resolve
 IP-CIDR6,2a04:4e41:1f05::/48,no-resolve
 IP-CIDR6,2a04:4e41:1f2::/48,no-resolve
-IP-CIDR6,2a04:4e41:401e:6000::/52,no-resolve
 IP-CIDR6,2a04:4e41:402e:6000::/52,no-resolve
 IP-CIDR6,2a04:4e41:403e:6000::/52,no-resolve
 IP-CIDR6,2a04:4e41:404e:6000::/52,no-resolve
@@ -331,6 +337,11 @@ IP-CIDR6,2a04:4e41:74:d600::/55,no-resolve
 IP-CIDR6,2a04:4e41:80:e700::/56,no-resolve
 IP-CIDR6,2a04:4e41:84:e700::/56,no-resolve
 IP-CIDR6,2a04:4e41:88:e700::/56,no-resolve
+IP-CIDR6,2a04:4e41:90:e100::/56,no-resolve
+IP-CIDR6,2a04:4e41:92:e100::/56,no-resolve
+IP-CIDR6,2a04:4e41:94:e100::/56,no-resolve
+IP-CIDR6,2a04:4e41:98:e100::/56,no-resolve
+IP-CIDR6,2a04:4e41:9c:e100::/56,no-resolve
 IP-CIDR6,2a07:d887:e500::/40,no-resolve
 IP-CIDR6,2a09:bac1:7580::/64,no-resolve
 IP-CIDR6,2a09:bac1:75a0::/64,no-resolve

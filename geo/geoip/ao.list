@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/ao.json
-# Status: complete; emitted: 592; unsupported: 0
+# Status: complete; emitted: 605; unsupported: 0
 IP-CIDR,102.130.192.0/19,no-resolve
 IP-CIDR,102.130.64.0/23,no-resolve
 IP-CIDR,102.130.66.0/25,no-resolve
@@ -162,7 +162,6 @@ IP-CIDR,104.30.135.35/32,no-resolve
 IP-CIDR,104.44.65.0/24,no-resolve
 IP-CIDR,105.168.0.0/13,no-resolve
 IP-CIDR,129.122.128.0/17,no-resolve
-IP-CIDR,140.248.56.7/32,no-resolve
 IP-CIDR,140.248.57.7/32,no-resolve
 IP-CIDR,140.248.58.7/32,no-resolve
 IP-CIDR,140.248.59.7/32,no-resolve
@@ -296,7 +295,10 @@ IP-CIDR,160.225.64.0/19,no-resolve
 IP-CIDR,160.225.9.0/24,no-resolve
 IP-CIDR,160.225.96.0/24,no-resolve
 IP-CIDR,160.225.98.0/23,no-resolve
-IP-CIDR,160.242.16.0/20,no-resolve
+IP-CIDR,160.242.16.0/21,no-resolve
+IP-CIDR,160.242.24.0/23,no-resolve
+IP-CIDR,163.116.164.135/32,no-resolve
+IP-CIDR,163.116.164.20/32,no-resolve
 IP-CIDR,163.116.174.194/31,no-resolve
 IP-CIDR,163.116.180.115/32,no-resolve
 IP-CIDR,163.116.180.116/32,no-resolve
@@ -419,6 +421,13 @@ IP-CIDR,87.81.249.192/31,no-resolve
 IP-CIDR,87.81.250.192/31,no-resolve
 IP-CIDR,87.81.251.192/31,no-resolve
 IP-CIDR,87.81.253.192/31,no-resolve
+IP-CIDR,87.81.254.136/31,no-resolve
+IP-CIDR,90.96.178.101/32,no-resolve
+IP-CIDR,90.96.178.102/32,no-resolve
+IP-CIDR,94.192.64.136/31,no-resolve
+IP-CIDR,94.192.66.136/31,no-resolve
+IP-CIDR,94.192.68.136/31,no-resolve
+IP-CIDR,94.192.70.136/31,no-resolve
 IP-CIDR,94.192.72.136/31,no-resolve
 IP-CIDR,94.192.74.136/31,no-resolve
 IP-CIDR,94.192.76.136/31,no-resolve
@@ -494,7 +503,6 @@ IP-CIDR6,2a02:26f7:f10d:4000::/64,no-resolve
 IP-CIDR6,2a04:4e41:12c1::/48,no-resolve
 IP-CIDR6,2a04:4e41:1605::/48,no-resolve
 IP-CIDR6,2a04:4e41:1e3::/48,no-resolve
-IP-CIDR6,2a04:4e41:4010:7000::/52,no-resolve
 IP-CIDR6,2a04:4e41:4020:7000::/52,no-resolve
 IP-CIDR6,2a04:4e41:4030:7000::/52,no-resolve
 IP-CIDR6,2a04:4e41:4040:7000::/52,no-resolve
@@ -512,6 +520,11 @@ IP-CIDR6,2a04:4e41:7802::/48,no-resolve
 IP-CIDR6,2a04:4e41:80:3800::/56,no-resolve
 IP-CIDR6,2a04:4e41:84:3800::/56,no-resolve
 IP-CIDR6,2a04:4e41:88:3800::/56,no-resolve
+IP-CIDR6,2a04:4e41:90:3800::/56,no-resolve
+IP-CIDR6,2a04:4e41:92:3800::/56,no-resolve
+IP-CIDR6,2a04:4e41:94:3800::/56,no-resolve
+IP-CIDR6,2a04:4e41:98:3800::/56,no-resolve
+IP-CIDR6,2a04:4e41:9c:3800::/56,no-resolve
 IP-CIDR6,2a07:6040::/29,no-resolve
 IP-CIDR6,2a07:d887:700::/40,no-resolve
 IP-CIDR6,2a09:bac0:1000:481::/64,no-resolve

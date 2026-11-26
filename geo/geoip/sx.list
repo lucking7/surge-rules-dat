@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/sx.json
-# Status: complete; emitted: 114; unsupported: 0
+# Status: complete; emitted: 115; unsupported: 0
 IP-CIDR,104.28.13.52/31,no-resolve
 IP-CIDR,104.28.13.54/32,no-resolve
 IP-CIDR,104.28.188.54/31,no-resolve
@@ -21,7 +21,6 @@ IP-CIDR,136.23.40.216/32,no-resolve
 IP-CIDR,136.23.8.220/32,no-resolve
 IP-CIDR,140.248.14.46/31,no-resolve
 IP-CIDR,140.248.46.124/31,no-resolve
-IP-CIDR,140.248.56.210/32,no-resolve
 IP-CIDR,140.248.57.210/32,no-resolve
 IP-CIDR,140.248.58.210/32,no-resolve
 IP-CIDR,140.248.59.210/32,no-resolve
@@ -55,8 +54,11 @@ IP-CIDR,200.0.22.0/23,no-resolve
 IP-CIDR,200.7.32.0/19,no-resolve
 IP-CIDR,201.220.0.0/20,no-resolve
 IP-CIDR,45.138.10.80/30,no-resolve
+IP-CIDR,65.198.230.0/24,no-resolve
+IP-CIDR,65.217.50.0/24,no-resolve
 IP-CIDR,65.248.160.0/24,no-resolve
 IP-CIDR,72.252.8.0/21,no-resolve
+IP-CIDR,90.96.190.127/32,no-resolve
 IP-CIDR6,2001:13c7:6002::/48,no-resolve
 IP-CIDR6,2001:470:19:77d::/64,no-resolve
 IP-CIDR6,2001:470:36:1a1::/64,no-resolve
@@ -81,7 +83,7 @@ IP-CIDR6,2803:b340::/32,no-resolve
 IP-CIDR6,2803:f940::/32,no-resolve
 IP-CIDR6,2a02:26f7:b4c0:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:b4c1:4000::/64,no-resolve
-IP-CIDR6,2a02:26f7:b4c2::/48,no-resolve
+IP-CIDR6,2a02:26f7:b4c2:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:b4c3:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:b4c4::/48,no-resolve
 IP-CIDR6,2a02:26f7:b4c5:4000::/64,no-resolve
@@ -91,7 +93,6 @@ IP-CIDR6,2a02:26f7:b4d0:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:b4d1:4000::/64,no-resolve
 IP-CIDR6,2a04:4e41:3a3b::/48,no-resolve
 IP-CIDR6,2a04:4e41:3e1f::/48,no-resolve
-IP-CIDR6,2a04:4e41:401d:2000::/52,no-resolve
 IP-CIDR6,2a04:4e41:402d:2000::/52,no-resolve
 IP-CIDR6,2a04:4e41:403d:2000::/52,no-resolve
 IP-CIDR6,2a04:4e41:404d:2000::/52,no-resolve
