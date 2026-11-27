@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS10796.json
-# Status: complete; emitted: 6333; unsupported: 0
+# Status: complete; emitted: 6346; unsupported: 0
 IP-CIDR,104.230.0.0/17,no-resolve
 IP-CIDR,104.230.128.0/21,no-resolve
 IP-CIDR,104.230.136.0/27,no-resolve
@@ -3658,8 +3658,34 @@ IP-CIDR6,2603:6011:7e20::/43,no-resolve
 IP-CIDR6,2603:6011:7e40::/42,no-resolve
 IP-CIDR6,2603:6011:7e80::/41,no-resolve
 IP-CIDR6,2603:6011:7f00::/40,no-resolve
-IP-CIDR6,2603:6011:8000::/37,no-resolve
+IP-CIDR6,2603:6011:8000:8000::/53,no-resolve
+IP-CIDR6,2603:6011:8000:8800::/55,no-resolve
+IP-CIDR6,2603:6011:8000:8a00::/60,no-resolve
+IP-CIDR6,2603:6011:8000:8a10::/62,no-resolve
+IP-CIDR6,2603:6011:8000:8a14::/63,no-resolve
+IP-CIDR6,2603:6011:8000:8a16::/64,no-resolve
+IP-CIDR6,2603:6011:8000:8a18::/61,no-resolve
+IP-CIDR6,2603:6011:8000:8a20::/59,no-resolve
+IP-CIDR6,2603:6011:8000:8a40::/58,no-resolve
+IP-CIDR6,2603:6011:8000:8a80::/57,no-resolve
+IP-CIDR6,2603:6011:8000:8b00::/56,no-resolve
+IP-CIDR6,2603:6011:8000:8c00::/54,no-resolve
+IP-CIDR6,2603:6011:8000:9000::/52,no-resolve
+IP-CIDR6,2603:6011:8000::/49,no-resolve
+IP-CIDR6,2603:6011:8000:a000::/51,no-resolve
+IP-CIDR6,2603:6011:8000:c000::/50,no-resolve
+IP-CIDR6,2603:6011:8001::/48,no-resolve
+IP-CIDR6,2603:6011:8002::/47,no-resolve
+IP-CIDR6,2603:6011:8004::/46,no-resolve
+IP-CIDR6,2603:6011:8008::/45,no-resolve
 IP-CIDR6,2603:6011:800::/39,no-resolve
+IP-CIDR6,2603:6011:8010::/44,no-resolve
+IP-CIDR6,2603:6011:8020::/43,no-resolve
+IP-CIDR6,2603:6011:8040::/42,no-resolve
+IP-CIDR6,2603:6011:8080::/41,no-resolve
+IP-CIDR6,2603:6011:8100::/40,no-resolve
+IP-CIDR6,2603:6011:8200::/39,no-resolve
+IP-CIDR6,2603:6011:8400::/38,no-resolve
 IP-CIDR6,2603:6011:8800::/38,no-resolve
 IP-CIDR6,2603:6011:8c00::/40,no-resolve
 IP-CIDR6,2603:6011:8d00::/48,no-resolve
@@ -3773,20 +3799,7 @@ IP-CIDR6,2603:6011:9601:2d40::/58,no-resolve
 IP-CIDR6,2603:6011:9601:2d80::/57,no-resolve
 IP-CIDR6,2603:6011:9601:2e00::/55,no-resolve
 IP-CIDR6,2603:6011:9601:3000::/52,no-resolve
-IP-CIDR6,2603:6011:9601:4000::/51,no-resolve
-IP-CIDR6,2603:6011:9601:6000::/52,no-resolve
-IP-CIDR6,2603:6011:9601:7000::/53,no-resolve
-IP-CIDR6,2603:6011:9601:7800::/54,no-resolve
-IP-CIDR6,2603:6011:9601:7c00::/57,no-resolve
-IP-CIDR6,2603:6011:9601:7c80::/58,no-resolve
-IP-CIDR6,2603:6011:9601:7cc0::/59,no-resolve
-IP-CIDR6,2603:6011:9601:7ce0::/61,no-resolve
-IP-CIDR6,2603:6011:9601:7ce9::/64,no-resolve
-IP-CIDR6,2603:6011:9601:7cea::/63,no-resolve
-IP-CIDR6,2603:6011:9601:7cec::/62,no-resolve
-IP-CIDR6,2603:6011:9601:7cf0::/60,no-resolve
-IP-CIDR6,2603:6011:9601:7d00::/56,no-resolve
-IP-CIDR6,2603:6011:9601:7e00::/55,no-resolve
+IP-CIDR6,2603:6011:9601:4000::/50,no-resolve
 IP-CIDR6,2603:6011:9601:8000::/49,no-resolve
 IP-CIDR6,2603:6011:9601:800::/55,no-resolve
 IP-CIDR6,2603:6011:9601::/53,no-resolve

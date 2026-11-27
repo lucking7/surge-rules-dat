@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS6327.json
-# Status: complete; emitted: 435; unsupported: 0
+# Status: complete; emitted: 413; unsupported: 0
 IP-CIDR,104.219.156.0/22,no-resolve
 IP-CIDR,129.41.91.0/24,no-resolve
 IP-CIDR,140.235.122.0/24,no-resolve
@@ -9,7 +9,8 @@ IP-CIDR,142.200.211.0/24,no-resolve
 IP-CIDR,142.44.0.0/21,no-resolve
 IP-CIDR,142.44.25.0/24,no-resolve
 IP-CIDR,142.44.26.0/23,no-resolve
-IP-CIDR,142.44.28.0/22,no-resolve
+IP-CIDR,142.44.29.0/24,no-resolve
+IP-CIDR,142.44.30.0/23,no-resolve
 IP-CIDR,156.11.14.0/23,no-resolve
 IP-CIDR,161.129.144.0/21,no-resolve
 IP-CIDR,162.217.232.0/21,no-resolve
@@ -262,30 +263,7 @@ IP-CIDR6,2604:3d08:2000::/35,no-resolve
 IP-CIDR6,2604:3d08:4000::/35,no-resolve
 IP-CIDR6,2604:3d08:6000::/36,no-resolve
 IP-CIDR6,2604:3d08:7000::/37,no-resolve
-IP-CIDR6,2604:3d08:7800::/41,no-resolve
-IP-CIDR6,2604:3d08:7880::/46,no-resolve
-IP-CIDR6,2604:3d08:7884::/47,no-resolve
-IP-CIDR6,2604:3d08:7886::/48,no-resolve
-IP-CIDR6,2604:3d08:7887:8000::/52,no-resolve
-IP-CIDR6,2604:3d08:7887:9000::/53,no-resolve
-IP-CIDR6,2604:3d08:7887:9800::/54,no-resolve
-IP-CIDR6,2604:3d08:7887:9c00::/55,no-resolve
-IP-CIDR6,2604:3d08:7887:9e01::/64,no-resolve
-IP-CIDR6,2604:3d08:7887:9e02::/63,no-resolve
-IP-CIDR6,2604:3d08:7887:9e04::/62,no-resolve
-IP-CIDR6,2604:3d08:7887:9e08::/61,no-resolve
-IP-CIDR6,2604:3d08:7887:9e10::/60,no-resolve
-IP-CIDR6,2604:3d08:7887:9e20::/59,no-resolve
-IP-CIDR6,2604:3d08:7887:9e40::/58,no-resolve
-IP-CIDR6,2604:3d08:7887:9e80::/57,no-resolve
-IP-CIDR6,2604:3d08:7887:9f00::/56,no-resolve
-IP-CIDR6,2604:3d08:7887::/49,no-resolve
-IP-CIDR6,2604:3d08:7887:a000::/51,no-resolve
-IP-CIDR6,2604:3d08:7887:c000::/50,no-resolve
-IP-CIDR6,2604:3d08:7888::/45,no-resolve
-IP-CIDR6,2604:3d08:7890::/44,no-resolve
-IP-CIDR6,2604:3d08:78a0::/43,no-resolve
-IP-CIDR6,2604:3d08:78c0::/42,no-resolve
+IP-CIDR6,2604:3d08:7800::/40,no-resolve
 IP-CIDR6,2604:3d08:7900::/42,no-resolve
 IP-CIDR6,2604:3d08:7940::/43,no-resolve
 IP-CIDR6,2604:3d08:7960::/44,no-resolve

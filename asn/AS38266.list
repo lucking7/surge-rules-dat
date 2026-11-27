@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS38266.json
-# Status: complete; emitted: 427; unsupported: 0
+# Status: complete; emitted: 425; unsupported: 0
 IP-CIDR,1.38.0.0/17,no-resolve
 IP-CIDR,1.38.128.0/19,no-resolve
 IP-CIDR,1.38.160.0/21,no-resolve
@@ -12,7 +12,7 @@ IP-CIDR,1.38.212.0/23,no-resolve
 IP-CIDR,1.38.216.0/21,no-resolve
 IP-CIDR,1.38.232.0/21,no-resolve
 IP-CIDR,1.38.240.0/21,no-resolve
-IP-CIDR,1.39.0.0/18,no-resolve
+IP-CIDR,1.39.0.0/17,no-resolve
 IP-CIDR,1.39.128.0/19,no-resolve
 IP-CIDR,1.39.160.0/22,no-resolve
 IP-CIDR,1.39.168.0/21,no-resolve
@@ -23,12 +23,6 @@ IP-CIDR,1.39.216.0/22,no-resolve
 IP-CIDR,1.39.220.0/24,no-resolve
 IP-CIDR,1.39.222.0/23,no-resolve
 IP-CIDR,1.39.224.0/19,no-resolve
-IP-CIDR,1.39.64.0/21,no-resolve
-IP-CIDR,1.39.72.0/23,no-resolve
-IP-CIDR,1.39.75.0/24,no-resolve
-IP-CIDR,1.39.76.0/22,no-resolve
-IP-CIDR,1.39.80.0/20,no-resolve
-IP-CIDR,1.39.96.0/19,no-resolve
 IP-CIDR,104.94.19.0/24,no-resolve
 IP-CIDR,112.79.0.0/19,no-resolve
 IP-CIDR,112.79.104.0/21,no-resolve
@@ -92,6 +86,7 @@ IP-CIDR6,2402:3a80:10c0::/43,no-resolve
 IP-CIDR6,2402:3a80:1180::/42,no-resolve
 IP-CIDR6,2402:3a80:1240::/43,no-resolve
 IP-CIDR6,2402:3a80:12::/48,no-resolve
+IP-CIDR6,2402:3a80:1320::/43,no-resolve
 IP-CIDR6,2402:3a80:1360::/47,no-resolve
 IP-CIDR6,2402:3a80:136a::/47,no-resolve
 IP-CIDR6,2402:3a80:136c::/46,no-resolve
@@ -117,6 +112,7 @@ IP-CIDR6,2402:3a80:172c::/48,no-resolve
 IP-CIDR6,2402:3a80:1730::/48,no-resolve
 IP-CIDR6,2402:3a80:1732::/48,no-resolve
 IP-CIDR6,2402:3a80:1760::/48,no-resolve
+IP-CIDR6,2402:3a80:1820::/43,no-resolve
 IP-CIDR6,2402:3a80:1860::/43,no-resolve
 IP-CIDR6,2402:3a80:18::/46,no-resolve
 IP-CIDR6,2402:3a80:18a0::/43,no-resolve
@@ -355,9 +351,11 @@ IP-CIDR6,2402:3a80:4b00::/42,no-resolve
 IP-CIDR6,2402:3a80:4b80::/41,no-resolve
 IP-CIDR6,2402:3a80:4c00::/40,no-resolve
 IP-CIDR6,2402:3a80:4d00::/41,no-resolve
-IP-CIDR6,2402:3a80:4d80::/44,no-resolve
-IP-CIDR6,2402:3a80:4da0::/44,no-resolve
+IP-CIDR6,2402:3a80:4d80::/42,no-resolve
+IP-CIDR6,2402:3a80:4ec0::/42,no-resolve
+IP-CIDR6,2402:3a80:4f00::/42,no-resolve
 IP-CIDR6,2402:3a80:5003::/48,no-resolve
+IP-CIDR6,2402:3a80:500b::/48,no-resolve
 IP-CIDR6,2402:3a80:50::/47,no-resolve
 IP-CIDR6,2402:3a80:52::/48,no-resolve
 IP-CIDR6,2402:3a80:540::/43,no-resolve
