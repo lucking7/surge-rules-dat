@@ -1,8 +1,18 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS36937.json
-# Status: complete; emitted: 21; unsupported: 0
+# Status: complete; emitted: 31; unsupported: 0
 IP-CIDR,195.206.65.0/24,no-resolve
-IP-CIDR,41.160.0.0/13,no-resolve
+IP-CIDR,41.160.0.0/18,no-resolve
+IP-CIDR,41.160.128.0/17,no-resolve
+IP-CIDR,41.160.64.0/20,no-resolve
+IP-CIDR,41.160.80.0/21,no-resolve
+IP-CIDR,41.160.89.0/24,no-resolve
+IP-CIDR,41.160.90.0/23,no-resolve
+IP-CIDR,41.160.92.0/22,no-resolve
+IP-CIDR,41.160.96.0/19,no-resolve
+IP-CIDR,41.161.0.0/16,no-resolve
+IP-CIDR,41.162.0.0/15,no-resolve
+IP-CIDR,41.164.0.0/14,no-resolve
 IP-CIDR,41.168.0.0/15,no-resolve
 IP-CIDR,41.170.0.0/19,no-resolve
 IP-CIDR,41.170.128.0/17,no-resolve
@@ -19,6 +29,6 @@ IP-CIDR,41.173.16.0/23,no-resolve
 IP-CIDR,41.173.162.0/23,no-resolve
 IP-CIDR,41.173.183.0/24,no-resolve
 IP-CIDR,41.173.19.0/24,no-resolve
-IP-CIDR,41.173.27.0/24,no-resolve
+IP-CIDR,41.173.24.0/22,no-resolve
 IP-CIDR,41.173.64.0/18,no-resolve
 IP-CIDR6,2001:42a8::/32,no-resolve

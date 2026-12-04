@@ -1,9 +1,7 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS4601.json
 # Status: complete; emitted: 138; unsupported: 0
-IP-CIDR,147.189.216.0/23,no-resolve
-IP-CIDR,147.189.219.0/24,no-resolve
-IP-CIDR,147.189.220.0/22,no-resolve
+IP-CIDR,147.189.216.0/21,no-resolve
 IP-CIDR,193.5.16.0/23,no-resolve
 IP-CIDR,193.5.18.0/24,no-resolve
 IP-CIDR6,2a0d:3dc0:4000::/38,no-resolve
@@ -51,6 +49,7 @@ IP-CIDR6,2a0d:3dc1:7c00::/40,no-resolve
 IP-CIDR6,2a0d:3dc1:7d00::/45,no-resolve
 IP-CIDR6,2a0d:3dc1:7d08::/46,no-resolve
 IP-CIDR6,2a0d:3dc1:7d0c::/47,no-resolve
+IP-CIDR6,2a0d:3dc1:7d0e::/48,no-resolve
 IP-CIDR6,2a0d:3dc1:7d10::/48,no-resolve
 IP-CIDR6,2a0d:3dc1:7d13::/48,no-resolve
 IP-CIDR6,2a0d:3dc1:7d14::/46,no-resolve
@@ -86,16 +85,17 @@ IP-CIDR6,2a0d:3dc1:b5b0::/45,no-resolve
 IP-CIDR6,2a0d:3dc1:b5ba::/47,no-resolve
 IP-CIDR6,2a0d:3dc1:b5bc::/46,no-resolve
 IP-CIDR6,2a0d:3dc1:b5c0::/42,no-resolve
-IP-CIDR6,2a0d:3dc1:b600::/40,no-resolve
-IP-CIDR6,2a0d:3dc1:b700::/41,no-resolve
-IP-CIDR6,2a0d:3dc1:b780::/44,no-resolve
-IP-CIDR6,2a0d:3dc1:b790::/45,no-resolve
-IP-CIDR6,2a0d:3dc1:b798::/47,no-resolve
-IP-CIDR6,2a0d:3dc1:b79a::/48,no-resolve
-IP-CIDR6,2a0d:3dc1:b79c::/46,no-resolve
-IP-CIDR6,2a0d:3dc1:b7a0::/43,no-resolve
-IP-CIDR6,2a0d:3dc1:b7c0::/42,no-resolve
-IP-CIDR6,2a0d:3dc1:b800::/37,no-resolve
+IP-CIDR6,2a0d:3dc1:b600::/39,no-resolve
+IP-CIDR6,2a0d:3dc1:b800::/38,no-resolve
+IP-CIDR6,2a0d:3dc1:bc00::/44,no-resolve
+IP-CIDR6,2a0d:3dc1:bc10::/45,no-resolve
+IP-CIDR6,2a0d:3dc1:bc18::/47,no-resolve
+IP-CIDR6,2a0d:3dc1:bc1c::/46,no-resolve
+IP-CIDR6,2a0d:3dc1:bc20::/43,no-resolve
+IP-CIDR6,2a0d:3dc1:bc40::/42,no-resolve
+IP-CIDR6,2a0d:3dc1:bc80::/41,no-resolve
+IP-CIDR6,2a0d:3dc1:bd00::/40,no-resolve
+IP-CIDR6,2a0d:3dc1:be00::/39,no-resolve
 IP-CIDR6,2a0d:3dc1:c000::/41,no-resolve
 IP-CIDR6,2a0d:3dc1:c080::/42,no-resolve
 IP-CIDR6,2a0d:3dc1:c0c0::/43,no-resolve

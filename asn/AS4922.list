@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS4922.json
-# Status: complete; emitted: 866; unsupported: 0
+# Status: complete; emitted: 901; unsupported: 0
 IP-CIDR,104.218.184.0/24,no-resolve
 IP-CIDR,104.218.185.0/26,no-resolve
 IP-CIDR,104.218.185.112/29,no-resolve
@@ -33,7 +33,17 @@ IP-CIDR,184.170.96.0/20,no-resolve
 IP-CIDR,192.161.76.0/22,no-resolve
 IP-CIDR,192.34.160.0/21,no-resolve
 IP-CIDR,204.111.0.0/19,no-resolve
-IP-CIDR,204.111.112.0/21,no-resolve
+IP-CIDR,204.111.112.0/22,no-resolve
+IP-CIDR,204.111.116.0/24,no-resolve
+IP-CIDR,204.111.117.0/27,no-resolve
+IP-CIDR,204.111.117.128/25,no-resolve
+IP-CIDR,204.111.117.32/29,no-resolve
+IP-CIDR,204.111.117.40/31,no-resolve
+IP-CIDR,204.111.117.42/32,no-resolve
+IP-CIDR,204.111.117.44/30,no-resolve
+IP-CIDR,204.111.117.48/28,no-resolve
+IP-CIDR,204.111.117.64/26,no-resolve
+IP-CIDR,204.111.118.0/23,no-resolve
 IP-CIDR,204.111.121.0/24,no-resolve
 IP-CIDR,204.111.122.0/23,no-resolve
 IP-CIDR,204.111.124.0/22,no-resolve
@@ -318,7 +328,32 @@ IP-CIDR6,2606:a800:9b88::/45,no-resolve
 IP-CIDR6,2606:a800:9b90::/44,no-resolve
 IP-CIDR6,2606:a800:9ba0::/43,no-resolve
 IP-CIDR6,2606:a800:9bc0::/42,no-resolve
-IP-CIDR6,2606:a800:9c00::/38,no-resolve
+IP-CIDR6,2606:a800:9c00::/39,no-resolve
+IP-CIDR6,2606:a800:9e00::/40,no-resolve
+IP-CIDR6,2606:a800:9f00::/41,no-resolve
+IP-CIDR6,2606:a800:9f80:4000::/51,no-resolve
+IP-CIDR6,2606:a800:9f80:6000::/56,no-resolve
+IP-CIDR6,2606:a800:9f80:6100::/57,no-resolve
+IP-CIDR6,2606:a800:9f80:6180::/58,no-resolve
+IP-CIDR6,2606:a800:9f80:61c0::/59,no-resolve
+IP-CIDR6,2606:a800:9f80:61e1::/64,no-resolve
+IP-CIDR6,2606:a800:9f80:61e2::/63,no-resolve
+IP-CIDR6,2606:a800:9f80:61e4::/62,no-resolve
+IP-CIDR6,2606:a800:9f80:61e8::/61,no-resolve
+IP-CIDR6,2606:a800:9f80:61f0::/60,no-resolve
+IP-CIDR6,2606:a800:9f80:6200::/55,no-resolve
+IP-CIDR6,2606:a800:9f80:6400::/54,no-resolve
+IP-CIDR6,2606:a800:9f80:6800::/53,no-resolve
+IP-CIDR6,2606:a800:9f80:7000::/52,no-resolve
+IP-CIDR6,2606:a800:9f80:8000::/49,no-resolve
+IP-CIDR6,2606:a800:9f80::/50,no-resolve
+IP-CIDR6,2606:a800:9f81::/48,no-resolve
+IP-CIDR6,2606:a800:9f82::/47,no-resolve
+IP-CIDR6,2606:a800:9f84::/46,no-resolve
+IP-CIDR6,2606:a800:9f88::/45,no-resolve
+IP-CIDR6,2606:a800:9f90::/44,no-resolve
+IP-CIDR6,2606:a800:9fa0::/43,no-resolve
+IP-CIDR6,2606:a800:9fc0::/42,no-resolve
 IP-CIDR6,2606:a800::/33,no-resolve
 IP-CIDR6,2606:a800:a000::/36,no-resolve
 IP-CIDR6,2606:a800:b000::/41,no-resolve
