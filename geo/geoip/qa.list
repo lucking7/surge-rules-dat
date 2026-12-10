@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/qa.json
-# Status: complete; emitted: 836; unsupported: 0
+# Status: complete; emitted: 845; unsupported: 0
 IP-CIDR,103.14.208.0/22,no-resolve
 IP-CIDR,103.152.175.0/24,no-resolve
 IP-CIDR,103.17.0.0/22,no-resolve
@@ -272,7 +272,7 @@ IP-CIDR,165.85.170.0/23,no-resolve
 IP-CIDR,165.85.188.128/25,no-resolve
 IP-CIDR,172.217.108.128/26,no-resolve
 IP-CIDR,172.225.162.208/28,no-resolve
-IP-CIDR,172.225.207.128/25,no-resolve
+IP-CIDR,172.225.207.128/27,no-resolve
 IP-CIDR,172.225.221.144/28,no-resolve
 IP-CIDR,172.225.229.0/27,no-resolve
 IP-CIDR,172.68.59.0/24,no-resolve
@@ -342,12 +342,11 @@ IP-CIDR,213.35.64.0/22,no-resolve
 IP-CIDR,213.35.68.0/23,no-resolve
 IP-CIDR,213.35.72.0/21,no-resolve
 IP-CIDR,213.35.80.0/21,no-resolve
+IP-CIDR,23.103.169.192/26,no-resolve
 IP-CIDR,23.103.242.160/27,no-resolve
 IP-CIDR,23.15.44.0/22,no-resolve
 IP-CIDR,23.195.4.0/22,no-resolve
 IP-CIDR,23.248.180.0/24,no-resolve
-IP-CIDR,23.249.55.40/32,no-resolve
-IP-CIDR,23.249.55.47/32,no-resolve
 IP-CIDR,3.172.6.0/25,no-resolve
 IP-CIDR,31.11.48.0/21,no-resolve
 IP-CIDR,31.24.85.96/27,no-resolve
@@ -422,6 +421,7 @@ IP-CIDR,52.105.247.0/24,no-resolve
 IP-CIDR,52.105.248.0/24,no-resolve
 IP-CIDR,52.106.185.160/27,no-resolve
 IP-CIDR,52.107.243.224/27,no-resolve
+IP-CIDR,52.107.57.192/26,no-resolve
 IP-CIDR,52.108.130.0/24,no-resolve
 IP-CIDR,52.109.148.0/23,no-resolve
 IP-CIDR,52.110.18.160/27,no-resolve
@@ -470,6 +470,14 @@ IP-CIDR,81.29.160.0/20,no-resolve
 IP-CIDR,81.85.84.0/22,no-resolve
 IP-CIDR,82.148.96.0/19,no-resolve
 IP-CIDR,86.36.0.0/15,no-resolve
+IP-CIDR,86.53.28.0/23,no-resolve
+IP-CIDR,86.53.30.0/25,no-resolve
+IP-CIDR,86.53.30.128/26,no-resolve
+IP-CIDR,86.53.30.192/27,no-resolve
+IP-CIDR,86.53.30.224/30,no-resolve
+IP-CIDR,86.53.30.232/29,no-resolve
+IP-CIDR,86.53.30.240/28,no-resolve
+IP-CIDR,86.53.31.0/24,no-resolve
 IP-CIDR,86.62.192.0/18,no-resolve
 IP-CIDR,87.61.192.0/19,no-resolve
 IP-CIDR,87.81.255.142/31,no-resolve
@@ -566,6 +574,7 @@ IP-CIDR6,2603:1062:11:680::/61,no-resolve
 IP-CIDR6,2603:1063:130:200::/56,no-resolve
 IP-CIDR6,2603:1063:130::/55,no-resolve
 IP-CIDR6,2603:1063:2001:2f00::/56,no-resolve
+IP-CIDR6,2603:1063:2001:90e0::/60,no-resolve
 IP-CIDR6,2603:1063:2202:44::/62,no-resolve
 IP-CIDR6,2603:1063:231::/48,no-resolve
 IP-CIDR6,2603:1063:2429::/48,no-resolve

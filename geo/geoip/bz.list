@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/bz.json
-# Status: complete; emitted: 313; unsupported: 0
+# Status: complete; emitted: 315; unsupported: 0
 IP-CIDR,103.221.232.0/24,no-resolve
 IP-CIDR,104.243.213.0/24,no-resolve
 IP-CIDR,104.28.126.6/31,no-resolve
@@ -234,7 +234,9 @@ IP-CIDR6,2a02:26f7:c040:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:c040:cfc0::/62,no-resolve
 IP-CIDR6,2a02:26f7:c040:cfc4::/63,no-resolve
 IP-CIDR6,2a02:26f7:c041:4000::/64,no-resolve
-IP-CIDR6,2a02:26f7:c042::/48,no-resolve
+IP-CIDR6,2a02:26f7:c042:4000::/64,no-resolve
+IP-CIDR6,2a02:26f7:c042:cfc0::/62,no-resolve
+IP-CIDR6,2a02:26f7:c042:cfc4::/63,no-resolve
 IP-CIDR6,2a02:26f7:c043:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:c048:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:c048:cfc0::/62,no-resolve
