@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS45609.json
-# Status: complete; emitted: 1120; unsupported: 0
+# Status: complete; emitted: 1115; unsupported: 0
 IP-CIDR,103.235.8.0/22,no-resolve
 IP-CIDR,106.192.0.0/17,no-resolve
 IP-CIDR,106.192.128.0/20,no-resolve
@@ -289,7 +289,7 @@ IP-CIDR,223.238.128.0/21,no-resolve
 IP-CIDR,223.238.136.0/22,no-resolve
 IP-CIDR,223.238.144.0/20,no-resolve
 IP-CIDR,223.238.160.0/20,no-resolve
-IP-CIDR,223.238.180.0/22,no-resolve
+IP-CIDR,223.238.176.0/21,no-resolve
 IP-CIDR,223.238.184.0/22,no-resolve
 IP-CIDR,223.238.192.0/20,no-resolve
 IP-CIDR,223.238.224.0/20,no-resolve
@@ -489,9 +489,6 @@ IP-CIDR6,2401:4900:4900::/43,no-resolve
 IP-CIDR6,2401:4900:4940::/44,no-resolve
 IP-CIDR6,2401:4900:4990::/44,no-resolve
 IP-CIDR6,2401:4900:49a0::/44,no-resolve
-IP-CIDR6,2401:4900:4a60::/47,no-resolve
-IP-CIDR6,2401:4900:4a66::/47,no-resolve
-IP-CIDR6,2401:4900:4a68::/47,no-resolve
 IP-CIDR6,2401:4900:4a90::/44,no-resolve
 IP-CIDR6,2401:4900:4aa0::/45,no-resolve
 IP-CIDR6,2401:4900:4aa8::/46,no-resolve
@@ -529,12 +526,11 @@ IP-CIDR6,2401:4900:50a0::/45,no-resolve
 IP-CIDR6,2401:4900:50a8::/46,no-resolve
 IP-CIDR6,2401:4900:50ac::/48,no-resolve
 IP-CIDR6,2401:4900:5110::/44,no-resolve
-IP-CIDR6,2401:4900:5190::/44,no-resolve
+IP-CIDR6,2401:4900:5190::/48,no-resolve
 IP-CIDR6,2401:4900:51c0::/42,no-resolve
 IP-CIDR6,2401:4900:5230::/44,no-resolve
 IP-CIDR6,2401:4900:5240::/44,no-resolve
 IP-CIDR6,2401:4900:5270::/44,no-resolve
-IP-CIDR6,2401:4900:52b0::/44,no-resolve
 IP-CIDR6,2401:4900:52f0::/44,no-resolve
 IP-CIDR6,2401:4900:5300::/43,no-resolve
 IP-CIDR6,2401:4900:5388::/45,no-resolve
@@ -1081,8 +1077,7 @@ IP-CIDR6,2401:4900:d140::/42,no-resolve
 IP-CIDR6,2401:4900:d180::/43,no-resolve
 IP-CIDR6,2401:4900:d1a0::/44,no-resolve
 IP-CIDR6,2401:4900:d1f0::/44,no-resolve
-IP-CIDR6,2401:4900:d200::/41,no-resolve
-IP-CIDR6,2401:4900:d280::/42,no-resolve
+IP-CIDR6,2401:4900:d200::/40,no-resolve
 IP-CIDR6,2401:4900:d300::/42,no-resolve
 IP-CIDR6,2401:4900:d800::/42,no-resolve
 IP-CIDR6,2401:4900:d840::/43,no-resolve

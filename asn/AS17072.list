@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS17072.json
-# Status: complete; emitted: 1211; unsupported: 0
+# Status: complete; emitted: 1228; unsupported: 0
 IP-CIDR,138.186.28.0/23,no-resolve
 IP-CIDR,138.186.31.0/24,no-resolve
 IP-CIDR,186.96.13.0/24,no-resolve
@@ -214,7 +214,27 @@ IP-CIDR6,2806:2f0:10e0::/43,no-resolve
 IP-CIDR6,2806:2f0:1100::/47,no-resolve
 IP-CIDR6,2806:2f0:1102::/48,no-resolve
 IP-CIDR6,2806:2f0:1120::/43,no-resolve
-IP-CIDR6,2806:2f0:1160::/43,no-resolve
+IP-CIDR6,2806:2f0:1160::/48,no-resolve
+IP-CIDR6,2806:2f0:1161:8000::/50,no-resolve
+IP-CIDR6,2806:2f0:1161::/49,no-resolve
+IP-CIDR6,2806:2f0:1161:c000::/51,no-resolve
+IP-CIDR6,2806:2f0:1161:e000::/52,no-resolve
+IP-CIDR6,2806:2f0:1161:f000::/53,no-resolve
+IP-CIDR6,2806:2f0:1161:f800::/54,no-resolve
+IP-CIDR6,2806:2f0:1161:fc00::/55,no-resolve
+IP-CIDR6,2806:2f0:1161:fe00::/57,no-resolve
+IP-CIDR6,2806:2f0:1161:fe80::/58,no-resolve
+IP-CIDR6,2806:2f0:1161:fec0::/61,no-resolve
+IP-CIDR6,2806:2f0:1161:fec8::/63,no-resolve
+IP-CIDR6,2806:2f0:1161:feca::/64,no-resolve
+IP-CIDR6,2806:2f0:1161:fecc::/62,no-resolve
+IP-CIDR6,2806:2f0:1161:fed0::/60,no-resolve
+IP-CIDR6,2806:2f0:1161:fee0::/59,no-resolve
+IP-CIDR6,2806:2f0:1161:ff00::/56,no-resolve
+IP-CIDR6,2806:2f0:1162::/47,no-resolve
+IP-CIDR6,2806:2f0:1164::/46,no-resolve
+IP-CIDR6,2806:2f0:1168::/45,no-resolve
+IP-CIDR6,2806:2f0:1170::/44,no-resolve
 IP-CIDR6,2806:2f0:1180::/47,no-resolve
 IP-CIDR6,2806:2f0:1182::/48,no-resolve
 IP-CIDR6,2806:2f0:11::/48,no-resolve
@@ -496,11 +516,8 @@ IP-CIDR6,2806:2f0:51::/48,no-resolve
 IP-CIDR6,2806:2f0:51a0::/47,no-resolve
 IP-CIDR6,2806:2f0:51a2::/48,no-resolve
 IP-CIDR6,2806:2f0:51c0::/42,no-resolve
-IP-CIDR6,2806:2f0:5200::/42,no-resolve
-IP-CIDR6,2806:2f0:5260::/43,no-resolve
-IP-CIDR6,2806:2f0:5280::/41,no-resolve
+IP-CIDR6,2806:2f0:5200::/39,no-resolve
 IP-CIDR6,2806:2f0:52::/48,no-resolve
-IP-CIDR6,2806:2f0:5300::/40,no-resolve
 IP-CIDR6,2806:2f0:5400::/42,no-resolve
 IP-CIDR6,2806:2f0:5440::/47,no-resolve
 IP-CIDR6,2806:2f0:5442::/48,no-resolve

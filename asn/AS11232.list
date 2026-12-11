@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS11232.json
-# Status: complete; emitted: 784; unsupported: 0
+# Status: complete; emitted: 734; unsupported: 0
 IP-CIDR,129.101.0.0/19,no-resolve
 IP-CIDR,129.101.32.0/20,no-resolve
 IP-CIDR,129.101.48.0/21,no-resolve
@@ -102,19 +102,7 @@ IP-CIDR,184.83.64.0/18,no-resolve
 IP-CIDR,185.102.111.0/24,no-resolve
 IP-CIDR,192.103.41.0/24,no-resolve
 IP-CIDR,192.206.50.0/24,no-resolve
-IP-CIDR,208.107.0.0/18,no-resolve
-IP-CIDR,208.107.100.0/25,no-resolve
-IP-CIDR,208.107.100.128/28,no-resolve
-IP-CIDR,208.107.100.144/29,no-resolve
-IP-CIDR,208.107.100.152/32,no-resolve
-IP-CIDR,208.107.100.154/31,no-resolve
-IP-CIDR,208.107.100.156/30,no-resolve
-IP-CIDR,208.107.100.160/27,no-resolve
-IP-CIDR,208.107.100.192/26,no-resolve
-IP-CIDR,208.107.101.0/24,no-resolve
-IP-CIDR,208.107.102.0/23,no-resolve
-IP-CIDR,208.107.104.0/21,no-resolve
-IP-CIDR,208.107.112.0/20,no-resolve
+IP-CIDR,208.107.0.0/17,no-resolve
 IP-CIDR,208.107.128.0/18,no-resolve
 IP-CIDR,208.107.192.0/20,no-resolve
 IP-CIDR,208.107.208.0/21,no-resolve
@@ -135,8 +123,6 @@ IP-CIDR,208.107.220.96/27,no-resolve
 IP-CIDR,208.107.221.0/24,no-resolve
 IP-CIDR,208.107.222.0/23,no-resolve
 IP-CIDR,208.107.224.0/19,no-resolve
-IP-CIDR,208.107.64.0/19,no-resolve
-IP-CIDR,208.107.96.0/22,no-resolve
 IP-CIDR,208.65.96.0/22,no-resolve
 IP-CIDR,209.169.192.0/22,no-resolve
 IP-CIDR,209.169.198.0/23,no-resolve
@@ -179,19 +165,7 @@ IP-CIDR,24.111.215.218/31,no-resolve
 IP-CIDR,24.111.215.220/30,no-resolve
 IP-CIDR,24.111.215.224/27,no-resolve
 IP-CIDR,24.111.216.0/21,no-resolve
-IP-CIDR,24.111.224.0/20,no-resolve
-IP-CIDR,24.111.240.0/22,no-resolve
-IP-CIDR,24.111.244.0/25,no-resolve
-IP-CIDR,24.111.244.128/28,no-resolve
-IP-CIDR,24.111.244.144/30,no-resolve
-IP-CIDR,24.111.244.148/31,no-resolve
-IP-CIDR,24.111.244.151/32,no-resolve
-IP-CIDR,24.111.244.152/29,no-resolve
-IP-CIDR,24.111.244.160/27,no-resolve
-IP-CIDR,24.111.244.192/26,no-resolve
-IP-CIDR,24.111.245.0/24,no-resolve
-IP-CIDR,24.111.246.0/23,no-resolve
-IP-CIDR,24.111.248.0/21,no-resolve
+IP-CIDR,24.111.224.0/19,no-resolve
 IP-CIDR,24.111.64.0/19,no-resolve
 IP-CIDR,24.111.96.0/20,no-resolve
 IP-CIDR,24.124.0.0/21,no-resolve
@@ -333,18 +307,6 @@ IP-CIDR,69.9.249.0/24,no-resolve
 IP-CIDR,69.9.250.0/23,no-resolve
 IP-CIDR,69.9.252.0/22,no-resolve
 IP-CIDR,96.2.0.0/23,no-resolve
-IP-CIDR,96.2.112.0/23,no-resolve
-IP-CIDR,96.2.114.0/24,no-resolve
-IP-CIDR,96.2.115.0/26,no-resolve
-IP-CIDR,96.2.115.128/25,no-resolve
-IP-CIDR,96.2.115.64/32,no-resolve
-IP-CIDR,96.2.115.66/31,no-resolve
-IP-CIDR,96.2.115.68/30,no-resolve
-IP-CIDR,96.2.115.72/29,no-resolve
-IP-CIDR,96.2.115.80/28,no-resolve
-IP-CIDR,96.2.115.96/27,no-resolve
-IP-CIDR,96.2.116.0/22,no-resolve
-IP-CIDR,96.2.120.0/21,no-resolve
 IP-CIDR,96.2.128.0/18,no-resolve
 IP-CIDR,96.2.16.0/20,no-resolve
 IP-CIDR,96.2.192.0/22,no-resolve
@@ -397,9 +359,8 @@ IP-CIDR,96.2.58.97/32,no-resolve
 IP-CIDR,96.2.58.98/31,no-resolve
 IP-CIDR,96.2.59.0/24,no-resolve
 IP-CIDR,96.2.60.0/22,no-resolve
-IP-CIDR,96.2.64.0/19,no-resolve
+IP-CIDR,96.2.64.0/18,no-resolve
 IP-CIDR,96.2.8.0/21,no-resolve
-IP-CIDR,96.2.96.0/20,no-resolve
 IP-CIDR,96.3.0.0/20,no-resolve
 IP-CIDR,96.3.128.0/19,no-resolve
 IP-CIDR,96.3.16.0/21,no-resolve
@@ -624,18 +585,7 @@ IP-CIDR6,2605:4a80:2101:7a00::/55,no-resolve
 IP-CIDR6,2605:4a80:2101:7c00::/54,no-resolve
 IP-CIDR6,2605:4a80:2101:8000::/49,no-resolve
 IP-CIDR6,2605:4a80:2101::/50,no-resolve
-IP-CIDR6,2605:4a80:2102:1000::/54,no-resolve
-IP-CIDR6,2605:4a80:2102:1400::/55,no-resolve
-IP-CIDR6,2605:4a80:2102:1600::/56,no-resolve
-IP-CIDR6,2605:4a80:2102:1700::/57,no-resolve
-IP-CIDR6,2605:4a80:2102:1780::/58,no-resolve
-IP-CIDR6,2605:4a80:2102:17c0::/59,no-resolve
-IP-CIDR6,2605:4a80:2102:17e1::/64,no-resolve
-IP-CIDR6,2605:4a80:2102:17e2::/63,no-resolve
-IP-CIDR6,2605:4a80:2102:17e4::/62,no-resolve
-IP-CIDR6,2605:4a80:2102:17e8::/61,no-resolve
-IP-CIDR6,2605:4a80:2102:17f0::/60,no-resolve
-IP-CIDR6,2605:4a80:2102:1800::/53,no-resolve
+IP-CIDR6,2605:4a80:2102:1000::/52,no-resolve
 IP-CIDR6,2605:4a80:2102:2000::/51,no-resolve
 IP-CIDR6,2605:4a80:2102:4000::/50,no-resolve
 IP-CIDR6,2605:4a80:2102:400::/59,no-resolve

@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS19901.json
-# Status: complete; emitted: 1069; unsupported: 0
+# Status: complete; emitted: 1075; unsupported: 0
 IP-CIDR,143.103.0.0/19,no-resolve
 IP-CIDR,143.103.128.0/18,no-resolve
 IP-CIDR,143.103.192.0/22,no-resolve
@@ -328,7 +328,9 @@ IP-CIDR,64.40.65.0/24,no-resolve
 IP-CIDR,64.40.66.0/24,no-resolve
 IP-CIDR,64.40.68.0/22,no-resolve
 IP-CIDR,64.40.80.0/21,no-resolve
-IP-CIDR,65.12.0.0/16,no-resolve
+IP-CIDR,65.12.128.0/17,no-resolve
+IP-CIDR,65.12.32.0/19,no-resolve
+IP-CIDR,65.12.64.0/18,no-resolve
 IP-CIDR,65.131.208.0/20,no-resolve
 IP-CIDR,65.131.224.0/21,no-resolve
 IP-CIDR,65.131.232.0/22,no-resolve
@@ -640,8 +642,9 @@ IP-CIDR,67.77.48.0/23,no-resolve
 IP-CIDR,67.77.60.0/24,no-resolve
 IP-CIDR,67.77.64.0/22,no-resolve
 IP-CIDR,67.77.8.0/22,no-resolve
-IP-CIDR,68.212.0.0/18,no-resolve
-IP-CIDR,68.212.64.0/19,no-resolve
+IP-CIDR,68.212.0.0/17,no-resolve
+IP-CIDR,68.212.128.0/19,no-resolve
+IP-CIDR,68.212.224.0/19,no-resolve
 IP-CIDR,69.34.108.0/22,no-resolve
 IP-CIDR,69.34.118.0/24,no-resolve
 IP-CIDR,69.34.152.0/21,no-resolve
@@ -846,6 +849,11 @@ IP-CIDR,71.54.220.0/22,no-resolve
 IP-CIDR,71.54.32.0/19,no-resolve
 IP-CIDR,71.55.64.0/19,no-resolve
 IP-CIDR,74.167.0.0/16,no-resolve
+IP-CIDR,74.170.224.0/19,no-resolve
+IP-CIDR,74.187.0.0/19,no-resolve
+IP-CIDR,74.187.128.0/19,no-resolve
+IP-CIDR,74.187.224.0/19,no-resolve
+IP-CIDR,74.187.64.0/18,no-resolve
 IP-CIDR,74.4.240.0/21,no-resolve
 IP-CIDR,74.5.0.0/19,no-resolve
 IP-CIDR,74.5.124.0/24,no-resolve
@@ -1034,7 +1042,6 @@ IP-CIDR6,2606:5000:3c00::/38,no-resolve
 IP-CIDR6,2606:5000:4800::/39,no-resolve
 IP-CIDR6,2606:5000:4e00::/39,no-resolve
 IP-CIDR6,2606:5000:5000::/37,no-resolve
-IP-CIDR6,2606:5000:5800::/39,no-resolve
 IP-CIDR6,2606:5000:5c00::/38,no-resolve
 IP-CIDR6,2606:5000:6000::/39,no-resolve
 IP-CIDR6,2607:6c40:1::/48,no-resolve
@@ -1056,7 +1063,6 @@ IP-CIDR6,2607:6c40:c420::/44,no-resolve
 IP-CIDR6,2607:6c40:c440::/44,no-resolve
 IP-CIDR6,2607:6c40:c800::/44,no-resolve
 IP-CIDR6,2607:6c40:c840::/44,no-resolve
-IP-CIDR6,2607:6c40:d400::/44,no-resolve
 IP-CIDR6,2607:6c40:dc00::/44,no-resolve
 IP-CIDR6,2607:6c40:dc20::/44,no-resolve
 IP-CIDR6,2607:6c40:e400::/44,no-resolve

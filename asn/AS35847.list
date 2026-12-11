@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS35847.json
-# Status: complete; emitted: 1657; unsupported: 0
+# Status: complete; emitted: 1683; unsupported: 0
 IP-CIDR,139.94.0.0/28,no-resolve
 IP-CIDR,139.94.0.128/25,no-resolve
 IP-CIDR,139.94.0.16/31,no-resolve
@@ -113,7 +113,14 @@ IP-CIDR,139.94.204.120/29,no-resolve
 IP-CIDR,139.94.204.128/25,no-resolve
 IP-CIDR,139.94.204.64/27,no-resolve
 IP-CIDR,139.94.204.96/28,no-resolve
-IP-CIDR,139.94.205.0/24,no-resolve
+IP-CIDR,139.94.205.0/25,no-resolve
+IP-CIDR,139.94.205.128/27,no-resolve
+IP-CIDR,139.94.205.160/30,no-resolve
+IP-CIDR,139.94.205.164/31,no-resolve
+IP-CIDR,139.94.205.167/32,no-resolve
+IP-CIDR,139.94.205.168/29,no-resolve
+IP-CIDR,139.94.205.176/28,no-resolve
+IP-CIDR,139.94.205.192/26,no-resolve
 IP-CIDR,139.94.206.0/23,no-resolve
 IP-CIDR,139.94.208.0/23,no-resolve
 IP-CIDR,139.94.210.0/24,no-resolve
@@ -316,15 +323,7 @@ IP-CIDR,143.109.98.64/26,no-resolve
 IP-CIDR,143.109.99.0/24,no-resolve
 IP-CIDR,146.85.128.0/21,no-resolve
 IP-CIDR,146.85.136.0/22,no-resolve
-IP-CIDR,146.85.140.0/26,no-resolve
-IP-CIDR,146.85.140.128/25,no-resolve
-IP-CIDR,146.85.140.64/29,no-resolve
-IP-CIDR,146.85.140.73/32,no-resolve
-IP-CIDR,146.85.140.74/31,no-resolve
-IP-CIDR,146.85.140.76/30,no-resolve
-IP-CIDR,146.85.140.80/28,no-resolve
-IP-CIDR,146.85.140.96/27,no-resolve
-IP-CIDR,146.85.141.0/24,no-resolve
+IP-CIDR,146.85.140.0/23,no-resolve
 IP-CIDR,146.85.142.0/24,no-resolve
 IP-CIDR,146.85.143.0/25,no-resolve
 IP-CIDR,146.85.143.128/26,no-resolve
@@ -694,9 +693,20 @@ IP-CIDR6,2606:a300:9008:8640::/58,no-resolve
 IP-CIDR6,2606:a300:9008:8680::/57,no-resolve
 IP-CIDR6,2606:a300:9008:8700::/56,no-resolve
 IP-CIDR6,2606:a300:9008:8800::/53,no-resolve
-IP-CIDR6,2606:a300:9008:9000::/52,no-resolve
+IP-CIDR6,2606:a300:9008:9000::/53,no-resolve
 IP-CIDR6,2606:a300:9008:900::/57,no-resolve
+IP-CIDR6,2606:a300:9008:9800::/55,no-resolve
 IP-CIDR6,2606:a300:9008:980::/58,no-resolve
+IP-CIDR6,2606:a300:9008:9a00::/56,no-resolve
+IP-CIDR6,2606:a300:9008:9b00::/60,no-resolve
+IP-CIDR6,2606:a300:9008:9b10::/64,no-resolve
+IP-CIDR6,2606:a300:9008:9b12::/63,no-resolve
+IP-CIDR6,2606:a300:9008:9b14::/62,no-resolve
+IP-CIDR6,2606:a300:9008:9b18::/61,no-resolve
+IP-CIDR6,2606:a300:9008:9b20::/59,no-resolve
+IP-CIDR6,2606:a300:9008:9b40::/58,no-resolve
+IP-CIDR6,2606:a300:9008:9b80::/57,no-resolve
+IP-CIDR6,2606:a300:9008:9c00::/54,no-resolve
 IP-CIDR6,2606:a300:9008:9c0::/60,no-resolve
 IP-CIDR6,2606:a300:9008:9d0::/61,no-resolve
 IP-CIDR6,2606:a300:9008:9d8::/64,no-resolve
@@ -759,7 +769,22 @@ IP-CIDR6,2606:a300:9009:cfd0::/60,no-resolve
 IP-CIDR6,2606:a300:9009:cfe0::/59,no-resolve
 IP-CIDR6,2606:a300:9009:d000::/52,no-resolve
 IP-CIDR6,2606:a300:9009:e000::/51,no-resolve
-IP-CIDR6,2606:a300:900a::/48,no-resolve
+IP-CIDR6,2606:a300:900a:4000::/51,no-resolve
+IP-CIDR6,2606:a300:900a:6000::/56,no-resolve
+IP-CIDR6,2606:a300:900a:6100::/58,no-resolve
+IP-CIDR6,2606:a300:900a:6140::/59,no-resolve
+IP-CIDR6,2606:a300:900a:6160::/60,no-resolve
+IP-CIDR6,2606:a300:900a:6170::/61,no-resolve
+IP-CIDR6,2606:a300:900a:6178::/62,no-resolve
+IP-CIDR6,2606:a300:900a:617c::/64,no-resolve
+IP-CIDR6,2606:a300:900a:617e::/63,no-resolve
+IP-CIDR6,2606:a300:900a:6180::/57,no-resolve
+IP-CIDR6,2606:a300:900a:6200::/55,no-resolve
+IP-CIDR6,2606:a300:900a:6400::/54,no-resolve
+IP-CIDR6,2606:a300:900a:6800::/53,no-resolve
+IP-CIDR6,2606:a300:900a:7000::/52,no-resolve
+IP-CIDR6,2606:a300:900a:8000::/49,no-resolve
+IP-CIDR6,2606:a300:900a::/50,no-resolve
 IP-CIDR6,2606:a300:900b:2000::/52,no-resolve
 IP-CIDR6,2606:a300:900b:3000::/54,no-resolve
 IP-CIDR6,2606:a300:900b:3400::/55,no-resolve
@@ -1292,6 +1317,7 @@ IP-CIDR6,2606:a300:9020::/43,no-resolve
 IP-CIDR6,2606:a300:9040::/44,no-resolve
 IP-CIDR6,2606:a300:9050::/45,no-resolve
 IP-CIDR6,2606:a300:9060::/43,no-resolve
+IP-CIDR6,2606:a300:9080::/43,no-resolve
 IP-CIDR6,2606:a300::/48,no-resolve
 IP-CIDR6,2606:a300:b::/48,no-resolve
 IP-CIDR6,2606:a300:c::/46,no-resolve
