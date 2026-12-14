@@ -70,7 +70,7 @@ GitHub Actions 每 6 小时检查并重新生成，也支持手动运行；GitHu
 
 ## 当前快照
 
-上游 commit：[`da68e20e112f`](https://github.com/MetaCubeX/meta-rules-dat/commit/da68e20e112f8bc93760e2da4b9bb4021d347088)。
+上游 commit：[`65820cfb63f4`](https://github.com/MetaCubeX/meta-rules-dat/commit/65820cfb63f4af5b91ab2effc5cdc0213e3a4935)。
 
 共 86,151 个规则集，输出 2,400,707 条规则，另有 405 条正则记录无法用于 Surge RULE-SET。
 
