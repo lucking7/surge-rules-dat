@@ -1,5 +1,5 @@
 {
-  "upstream_sha": "65820cfb63f4af5b91ab2effc5cdc0213e3a4935",
+  "upstream_sha": "88d54d356b9a1e0eadf36a2933814f0f887d5e8b",
   "rules": [
     {
       "source": "geo-lite/geosite/private.json",
@@ -2363,18 +2363,6 @@
       "source": "geo/geosite/netflix.json",
       "field": "domain_regex",
       "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
-      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
-    },
-    {
-      "source": "geo/geosite/okaapps.json",
-      "field": "domain_regex",
-      "value": "^(.+\\.)*zh\\.okaapps\\.com$",
-      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
-    },
-    {
-      "source": "geo/geosite/okaapps@cn.json",
-      "field": "domain_regex",
-      "value": "^(.+\\.)*zh\\.okaapps\\.com$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
