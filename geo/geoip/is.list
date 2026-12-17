@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/is.json
-# Status: complete; emitted: 850; unsupported: 0
+# Status: complete; emitted: 857; unsupported: 0
 IP-CIDR,103.146.102.0/24,no-resolve
 IP-CIDR,104.28.11.31/32,no-resolve
 IP-CIDR,104.28.11.32/31,no-resolve
@@ -242,6 +242,8 @@ IP-CIDR,2.56.243.0/24,no-resolve
 IP-CIDR,204.3.12.0/24,no-resolve
 IP-CIDR,206.109.204.0/23,no-resolve
 IP-CIDR,208.167.192.32/29,no-resolve
+IP-CIDR,208.167.193.152/29,no-resolve
+IP-CIDR,208.167.199.8/29,no-resolve
 IP-CIDR,209.206.12.128/25,no-resolve
 IP-CIDR,212.108.116.0/24,no-resolve
 IP-CIDR,212.126.224.0/19,no-resolve
@@ -302,6 +304,7 @@ IP-CIDR,45.139.252.0/24,no-resolve
 IP-CIDR,45.15.177.16/30,no-resolve
 IP-CIDR,45.15.177.80/30,no-resolve
 IP-CIDR,45.151.214.0/24,no-resolve
+IP-CIDR,45.153.82.8/31,no-resolve
 IP-CIDR,45.86.201.0/24,no-resolve
 IP-CIDR,45.89.99.16/30,no-resolve
 IP-CIDR,45.89.99.80/30,no-resolve
@@ -331,6 +334,7 @@ IP-CIDR,81.171.72.0/28,no-resolve
 IP-CIDR,81.171.72.16/29,no-resolve
 IP-CIDR,81.171.72.240/28,no-resolve
 IP-CIDR,81.171.72.40/29,no-resolve
+IP-CIDR,81.27.71.34/31,no-resolve
 IP-CIDR,82.112.64.0/19,no-resolve
 IP-CIDR,82.148.64.0/19,no-resolve
 IP-CIDR,82.22.53.0/24,no-resolve
@@ -343,6 +347,8 @@ IP-CIDR,82.221.168.0/21,no-resolve
 IP-CIDR,82.221.176.0/20,no-resolve
 IP-CIDR,82.221.192.0/18,no-resolve
 IP-CIDR,83.173.0.0/18,no-resolve
+IP-CIDR,84.243.185.0/24,no-resolve
+IP-CIDR,84.243.186.0/24,no-resolve
 IP-CIDR,84.254.183.0/24,no-resolve
 IP-CIDR,85.116.64.0/19,no-resolve
 IP-CIDR,85.137.128.0/19,no-resolve
@@ -835,8 +841,9 @@ IP-CIDR6,2a10:9842::/31,no-resolve
 IP-CIDR6,2a10:9844::/30,no-resolve
 IP-CIDR6,2a10:ccc0:100::/44,no-resolve
 IP-CIDR6,2a11:24c0::/29,no-resolve
+IP-CIDR6,2a11:4143:1000::/55,no-resolve
+IP-CIDR6,2a11:4143:1001::/63,no-resolve
 IP-CIDR6,2a11:4143:1002::/64,no-resolve
-IP-CIDR6,2a12:bec0:683::/48,no-resolve
 IP-CIDR6,2a12:bf40::/29,no-resolve
 IP-CIDR6,2a12:f001:3000::/36,no-resolve
 IP-CIDR6,2a13:240:2b00::/40,no-resolve
