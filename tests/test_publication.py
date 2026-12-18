@@ -13,6 +13,7 @@ class PublicationTests(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         root = Path(temp.name)
+        self.root = root
         self.source, self.remote, self.dist = root / "source", root / "remote.git", root / "dist"
         self.scratch = root / "scratch"
         self.source.mkdir()
@@ -30,15 +31,18 @@ class PublicationTests(unittest.TestCase):
         (self.dist / "manifest.json").write_text(json.dumps({"upstream": {"sha": "a" * 40}}))
         (self.dist / "old.list").write_text("DOMAIN,old.example\n")
 
-    def command(self, *args, check=True, env=None):
-        return subprocess.run(args, cwd=self.source, check=check, text=True, capture_output=True, env=env)
+    def command(self, *args, check=True, env=None, cwd=None):
+        return subprocess.run(args, cwd=cwd or self.source, check=check, text=True, capture_output=True, env=env)
 
     def git(self, *args):
         return self.command("git", *args).stdout.strip()
 
-    def publish(self, check=True):
+    def git_in(self, repo, *args):
+        return self.command("git", *args, cwd=repo).stdout.strip()
+
+    def publish(self, check=True, cwd=None):
         env = {**os.environ, "TMPDIR": str(self.scratch)}
-        return self.command("bash", str(SCRIPT), str(self.dist), check=check, env=env)
+        return self.command("bash", str(SCRIPT), str(self.dist), check=check, env=env, cwd=cwd)
 
     def local_branches(self):
         return self.git("for-each-ref", "--format=%(refname) %(objectname)", "refs/heads/")
@@ -132,6 +136,25 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual((self.source / "source.txt").read_bytes(), source_bytes)
         self.assertEqual(self.git("show", ":source.txt"), index_content)
         self.assertEqual((self.source / "untracked.txt").read_text(), "untracked concurrent work\n")
+
+    def test_shallow_checkout_fetches_only_release_tip(self):
+        branches = self.local_branches()
+        self.git("push", "origin", "main")
+        self.publish()
+        (self.dist / "old.list").unlink()
+        (self.dist / "new.list").write_text("DOMAIN,new.example\n")
+        self.publish()
+        shallow = self.root / "shallow"
+        self.command("git", "clone", "--quiet", "--depth", "1", "--branch", "main",
+                     f"file://{self.remote}", str(shallow))
+        self.assertEqual(self.git_in(shallow, "rev-parse", "--is-shallow-repository"), "true")
+        (self.dist / "new.list").write_text("DOMAIN,latest.example\n")
+        self.publish(cwd=shallow)
+        self.assertEqual(self.git_in(shallow, "rev-parse", "--is-shallow-repository"), "true")
+        self.assertEqual(self.git_in(shallow, "rev-list", "--count", "FETCH_HEAD"), "1")
+        self.assertEqual(self.git("--git-dir", str(self.remote), "show", "release:new.list"),
+                         "DOMAIN,latest.example")
+        self.assert_cleaned_up(branches)
 
 
 if __name__ == "__main__":

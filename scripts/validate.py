@@ -10,13 +10,15 @@ from pathlib import Path
 import subprocess
 import tempfile
 
-from convert import domain_token, geo_lite_groups, read_rules
+from convert import domain_suffix, domain_token, geo_lite_groups, read_rules
 
 
 def validate_rule(line):
     parts = line.split(",")
-    if parts[0] in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD") and len(parts) == 2:
+    if parts[0] in ("DOMAIN", "DOMAIN-KEYWORD") and len(parts) == 2:
         domain_token(parts[1])
+    elif parts[0] == "DOMAIN-SUFFIX" and len(parts) == 2:
+        domain_suffix(parts[1])
     elif parts[0] in ("IP-CIDR", "IP-CIDR6") and len(parts) == 3 and parts[2] == "no-resolve":
         network = ipaddress.ip_network(parts[1], strict=True)
         if (network.version == 4) != (parts[0] == "IP-CIDR"):
@@ -49,11 +51,13 @@ def native_check(rules, cli):
 
 def validate(output, cli=None):
     output = Path(output)
-    manifest = json.loads((output / "manifest.json").read_text())
-    unsupported = json.loads((output / "unsupported.json").read_text())
+    manifest = json.loads((output / "manifest.json").read_text(encoding="utf-8"))
+    unsupported = json.loads((output / "unsupported.json").read_text(encoding="utf-8"))
     reported = Counter(record["source"] for record in unsupported["rules"])
     if unsupported["upstream_sha"] != manifest["upstream"]["sha"]:
         raise ValueError("unsupported report belongs to a different snapshot")
+    if set(reported) - {record["source"] for record in manifest["files"]}:
+        raise ValueError("unsupported report contains unknown sources")
     expected = set()
     unique_rules = set()
     emitted, lost, deduplicated, source_total = 0, 0, 0, 0
@@ -72,6 +76,9 @@ def validate(output, cli=None):
             raise ValueError(f"unsupported count mismatch: {path}")
         if record["input_rules"] != record["rules"] + record["unsupported"] + record["deduplicated"]:
             raise ValueError(f"input accounting mismatch: {path}")
+        status = "complete" if not record["unsupported"] else "partial" if rules else "unsupported_only"
+        if record["status"] != status:
+            raise ValueError(f"status mismatch: {path}")
         for rule in rules:
             validate_rule(rule)
         if cli:
@@ -84,6 +91,8 @@ def validate(output, cli=None):
         raise ValueError("manifest does not cover all rule files")
     if emitted != manifest["summary"]["emitted_rules"] or lost != manifest["summary"]["unsupported_rules"]:
         raise ValueError("summary count mismatch")
+    if len(unsupported["rules"]) != lost:
+        raise ValueError("unsupported report count mismatch")
     if deduplicated != manifest["summary"]["deduplicated_rules"] or source_total != manifest["summary"]["source_rules"]:
         raise ValueError("source accounting mismatch")
     merged_files = manifest.get("merged_files", [])
@@ -107,7 +116,7 @@ def validate(output, cli=None):
         union = sorted({rule for source in sources for rule in read_rules(output / source["path"])})
         unsupported_count = sum(source["unsupported"] for source in sources)
         status = "complete" if not unsupported_count else "partial" if union else "unsupported_only"
-        if rules != union or record["rules"] != len(union) or len(union) > 1_000_000:
+        if rules != union or record["rules"] != len(union):
             raise ValueError(f"merged rules differ from source union: {path}")
         if record["unsupported"] != unsupported_count or record["status"] != status:
             raise ValueError(f"merged status mismatch: {path}")
@@ -120,7 +129,7 @@ def validate(output, cli=None):
         merged_total += len(rules)
     if len(merged_files) != manifest["summary"].get("merged_rule_sets", 0) or merged_total != manifest["summary"].get("merged_rules", 0):
         raise ValueError("merged summary count mismatch")
-    actual = {str(p.relative_to(output)) for p in output.rglob("*.list")}
+    actual = {p.relative_to(output).as_posix() for p in output.rglob("*.list")}
     if actual != expected:
         raise ValueError("manifest does not cover all rule files")
     native = native_check(unique_rules, cli) if cli else None

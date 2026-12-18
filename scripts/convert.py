@@ -43,6 +43,13 @@ def domain_token(value):
     return value
 
 
+def domain_suffix(value):
+    domain_token(value)
+    if value.startswith("."):
+        raise ValueError("subdomain-only suffix requires a different Surge rule")
+    return value
+
+
 def convert_rules(data):
     if not isinstance(data, dict) or set(data) != {"version", "rules"}:
         raise ValueError("unexpected rule-set schema")
@@ -74,10 +81,7 @@ def convert_rules(data):
                     kind = "IP-CIDR" if network.version == 4 else "IP-CIDR6"
                     converted.add(f"{kind},{network},no-resolve")
                 elif key == "domain_suffix":
-                    domain_token(value)
-                    if value.startswith("."):
-                        raise ValueError("subdomain-only suffix requires a different Surge rule")
-                    converted.add("DOMAIN-SUFFIX," + value)
+                    converted.add("DOMAIN-SUFFIX," + domain_suffix(value))
                 elif key == "domain":
                     converted.add("DOMAIN," + domain_token(value))
                 elif key == "domain_keyword":
@@ -134,8 +138,6 @@ def merge_geo_lite(output, files):
     merged = []
     for name, sources in geo_lite_groups(files).items():
         rules = sorted({rule for source in sources for rule in read_rules(output / source["path"])})
-        if len(rules) > 1_000_000:
-            raise ValueError(f"Surge's per-rule-set limit exceeded: geo-lite/{name}")
         unsupported = sum(source["unsupported"] for source in sources)
         content, status = rule_set_content(rules, [source["source"] for source in sources],
                                           unsupported, merged=True)
@@ -173,8 +175,6 @@ def convert_archive(archive, output, sha):
                 raise ValueError(f"duplicate source path: {path}")
             raw = tar.extractfile(member).read()
             rules, unsupported, counts = convert_rules(json.loads(raw))
-            if len(rules) > 1_000_000:
-                raise ValueError(f"Surge's per-rule-set limit exceeded: {path}")
             target = str(PurePosixPath(path).with_suffix(".list"))
             field_counts.update(counts)
             input_count = sum(counts.values())

@@ -9,11 +9,11 @@ from urllib.parse import quote
 
 def catalog(output, repository):
     output = Path(output)
-    manifest = json.loads((output / "manifest.json").read_text())
+    manifest = json.loads((output / "manifest.json").read_text(encoding="utf-8"))
     summary = manifest["summary"]
     sha = manifest["upstream"]["sha"]
     base = f"https://raw.githubusercontent.com/{repository}/release/"
-    guide = (Path(__file__).resolve().parents[1] / "docs/usage.md").read_text()
+    guide = (Path(__file__).resolve().parents[1] / "docs/usage.md").read_text(encoding="utf-8")
     guide = guide.replace("{{REPOSITORY}}", repository)
     status = (f"\n## 当前快照\n\n上游 commit：[`{sha[:12]}`]"
               f"(https://github.com/MetaCubeX/meta-rules-dat/commit/{sha})。\n\n"
@@ -23,7 +23,7 @@ def catalog(output, repository):
               "合并入口是已有规则的并集，不重复计入上游规则统计。\n\n"
               "[分类目录](CATALOG.md)、[完整清单与校验值](manifest.json)、"
               "[无法转换的原始规则](unsupported.json)。\n")
-    (output / "README.md").write_text(guide + status)
+    (output / "README.md").write_text(guide + status, encoding="utf-8")
     rows = ["# 分类目录", "", "ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。", "",
             "`partial` 表示包含无法转换的正则；`unsupported_only` 表示没有可供 RULE-SET 使用的规则。", "",
             "| 分类 | 输出规则数 | 正则数 | 状态 |", "| --- | ---: | ---: | --- |"]
@@ -33,7 +33,7 @@ def catalog(output, repository):
         path = record["path"]
         rows.append(f"| [{path}]({base}{quote(path, safe='/')}) | {record['rules']} | "
                     f"{record['unsupported']} | {record['status']} |")
-    (output / "CATALOG.md").write_text("\n".join(rows) + "\n")
+    (output / "CATALOG.md").write_text("\n".join(rows) + "\n", encoding="utf-8")
     root = Path(__file__).resolve().parents[1]
     for name in ("LICENSE", "NOTICE.md"):
         (output / name).write_bytes((root / name).read_bytes())

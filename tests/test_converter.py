@@ -84,7 +84,8 @@ class RuleConversionTests(unittest.TestCase):
                 convert_rules(case)
 
     def test_output_validation_rejects_policy_and_wrong_ip_family(self):
-        for line in ["DOMAIN,example.com,DIRECT", "IP-CIDR,2001:db8::/32,no-resolve", "DOMAIN-REGEX,^x$"]:
+        for line in ["DOMAIN,example.com,DIRECT", "IP-CIDR,2001:db8::/32,no-resolve",
+                     "DOMAIN-REGEX,^x$", "DOMAIN-SUFFIX,.example.com"]:
             with self.subTest(line=line), self.assertRaises(ValueError):
                 validate_rule(line)
 
@@ -184,6 +185,25 @@ class SnapshotTests(SnapshotFixture, unittest.TestCase):
             (root / "output/asn/AS13335.list").write_text("DOMAIN,attacker.example\n")
             with self.assertRaisesRegex(ValueError, "checksum mismatch"):
                 validate(root / "output")
+
+    def test_mislabeled_status_and_unknown_unsupported_source_rejected(self):
+        with tempfile.TemporaryDirectory() as temp, contextlib.redirect_stdout(io.StringIO()):
+            root = Path(temp)
+            self.make_archive(root / "source.tar.gz")
+            output = root / "output"
+            manifest = convert_archive(root / "source.tar.gz", output, self.SHA)
+            record = next(record for record in manifest["files"] if record["path"] == "geo/geosite/example.list")
+            record["status"] = "complete"
+            (output / "manifest.json").write_text(json.dumps(manifest))
+            with self.assertRaisesRegex(ValueError, "status mismatch"):
+                validate(output)
+            convert_archive(root / "source.tar.gz", root / "second", self.SHA)
+            unsupported = json.loads((root / "second/unsupported.json").read_text())
+            unsupported["rules"].append({"source": "geo/geosite/ghost.json", "field": "domain_regex",
+                                         "value": "^x$", "reason": "unknown"})
+            (root / "second/unsupported.json").write_text(json.dumps(unsupported))
+            with self.assertRaisesRegex(ValueError, "unknown sources"):
+                validate(root / "second")
 
     def test_cli_rejects_conditionless_rule_without_publishing_manifest(self):
         with tempfile.TemporaryDirectory() as temp:

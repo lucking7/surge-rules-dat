@@ -16,7 +16,11 @@ cleanup() {
 trap cleanup EXIT
 
 if test -n "$(git ls-remote --heads origin refs/heads/release)"; then
-  git fetch origin release
+  if test "$(git rev-parse --is-shallow-repository)" = true; then
+    git fetch --depth=1 origin release
+  else
+    git fetch origin release
+  fi
   git worktree add --detach "$publish" FETCH_HEAD
 else
   branch="surge-publish-${scratch##*/}"
