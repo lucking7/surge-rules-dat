@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS47583.json
-# Status: complete; emitted: 467; unsupported: 0
+# Status: complete; emitted: 474; unsupported: 0
 IP-CIDR,103.199.184.0/22,no-resolve
 IP-CIDR,109.106.240.0/20,no-resolve
 IP-CIDR,109.176.196.0/22,no-resolve
@@ -21,8 +21,7 @@ IP-CIDR,145.223.80.0/20,no-resolve
 IP-CIDR,145.223.96.0/19,no-resolve
 IP-CIDR,145.79.0.0/20,no-resolve
 IP-CIDR,145.79.20.0/22,no-resolve
-IP-CIDR,145.79.208.0/21,no-resolve
-IP-CIDR,145.79.216.0/22,no-resolve
+IP-CIDR,145.79.208.0/20,no-resolve
 IP-CIDR,145.79.24.0/21,no-resolve
 IP-CIDR,145.79.48.0/23,no-resolve
 IP-CIDR,145.79.52.0/22,no-resolve
@@ -148,15 +147,20 @@ IP-CIDR,187.77.0.0/16,no-resolve
 IP-CIDR,187.78.176.0/20,no-resolve
 IP-CIDR,189.10.112.0/20,no-resolve
 IP-CIDR,189.105.32.0/19,no-resolve
+IP-CIDR,189.11.176.0/20,no-resolve
 IP-CIDR,189.12.192.0/20,no-resolve
+IP-CIDR,189.12.80.0/20,no-resolve
 IP-CIDR,189.12.96.0/19,no-resolve
 IP-CIDR,189.24.0.0/19,no-resolve
 IP-CIDR,189.24.32.0/20,no-resolve
+IP-CIDR,189.30.160.0/20,no-resolve
 IP-CIDR,189.31.32.0/20,no-resolve
 IP-CIDR,189.31.80.0/20,no-resolve
+IP-CIDR,189.31.96.0/20,no-resolve
 IP-CIDR,189.49.96.0/21,no-resolve
 IP-CIDR,189.72.144.0/20,no-resolve
 IP-CIDR,189.72.176.0/20,no-resolve
+IP-CIDR,189.73.128.0/20,no-resolve
 IP-CIDR,191.101.0.0/22,no-resolve
 IP-CIDR,191.101.104.0/24,no-resolve
 IP-CIDR,191.101.12.0/22,no-resolve
@@ -167,8 +171,8 @@ IP-CIDR,191.101.32.0/24,no-resolve
 IP-CIDR,191.101.70.0/23,no-resolve
 IP-CIDR,191.101.78.0/23,no-resolve
 IP-CIDR,191.101.80.0/23,no-resolve
-IP-CIDR,191.215.32.0/20,no-resolve
-IP-CIDR,191.218.160.0/21,no-resolve
+IP-CIDR,191.215.32.0/19,no-resolve
+IP-CIDR,191.218.160.0/20,no-resolve
 IP-CIDR,191.45.0.0/19,no-resolve
 IP-CIDR,191.96.1.0/24,no-resolve
 IP-CIDR,191.96.144.0/24,no-resolve
@@ -439,8 +443,11 @@ IP-CIDR,93.127.220.0/23,no-resolve
 IP-CIDR,93.188.160.0/21,no-resolve
 IP-CIDR6,2a02:4780:102::/48,no-resolve
 IP-CIDR6,2a02:4780:10::/44,no-resolve
+IP-CIDR6,2a02:4780:121::/48,no-resolve
 IP-CIDR6,2a02:4780:134::/48,no-resolve
 IP-CIDR6,2a02:4780:13f::/48,no-resolve
+IP-CIDR6,2a02:4780:141::/48,no-resolve
+IP-CIDR6,2a02:4780:142::/48,no-resolve
 IP-CIDR6,2a02:4780:20::/43,no-resolve
 IP-CIDR6,2a02:4780:40::/44,no-resolve
 IP-CIDR6,2a02:4780:4::/48,no-resolve

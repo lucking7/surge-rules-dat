@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS4809.json
-# Status: complete; emitted: 410; unsupported: 0
+# Status: complete; emitted: 416; unsupported: 0
 IP-CIDR,1.203.112.0/23,no-resolve
 IP-CIDR,1.71.103.0/24,no-resolve
 IP-CIDR,1.71.119.0/24,no-resolve
@@ -51,7 +51,11 @@ IP-CIDR,116.6.82.0/24,no-resolve
 IP-CIDR,116.6.84.0/22,no-resolve
 IP-CIDR,116.6.88.0/21,no-resolve
 IP-CIDR,116.6.96.0/19,no-resolve
-IP-CIDR,116.8.0.0/19,no-resolve
+IP-CIDR,116.8.0.0/22,no-resolve
+IP-CIDR,116.8.16.0/20,no-resolve
+IP-CIDR,116.8.4.0/24,no-resolve
+IP-CIDR,116.8.6.0/23,no-resolve
+IP-CIDR,116.8.8.0/21,no-resolve
 IP-CIDR,117.28.224.0/21,no-resolve
 IP-CIDR,117.28.234.0/24,no-resolve
 IP-CIDR,117.28.240.0/20,no-resolve
@@ -94,17 +98,16 @@ IP-CIDR,123.101.0.0/21,no-resolve
 IP-CIDR,123.101.12.0/24,no-resolve
 IP-CIDR,123.101.28.0/23,no-resolve
 IP-CIDR,123.101.8.0/22,no-resolve
-IP-CIDR,123.151.192.0/18,no-resolve
 IP-CIDR,123.167.110.0/23,no-resolve
-IP-CIDR,123.167.128.0/20,no-resolve
 IP-CIDR,123.167.156.0/22,no-resolve
 IP-CIDR,123.168.0.0/18,no-resolve
 IP-CIDR,123.172.0.0/19,no-resolve
-IP-CIDR,123.177.0.0/21,no-resolve
 IP-CIDR,123.177.14.0/23,no-resolve
-IP-CIDR,123.177.16.0/20,no-resolve
-IP-CIDR,123.177.32.0/20,no-resolve
-IP-CIDR,123.177.48.0/21,no-resolve
+IP-CIDR,123.177.24.0/21,no-resolve
+IP-CIDR,123.177.32.0/21,no-resolve
+IP-CIDR,123.177.4.0/22,no-resolve
+IP-CIDR,123.177.40.0/23,no-resolve
+IP-CIDR,123.177.50.0/23,no-resolve
 IP-CIDR,123.177.64.0/18,no-resolve
 IP-CIDR,123.177.8.0/22,no-resolve
 IP-CIDR,123.178.0.0/20,no-resolve
@@ -129,9 +132,12 @@ IP-CIDR,145.14.88.0/24,no-resolve
 IP-CIDR,145.14.90.0/24,no-resolve
 IP-CIDR,147.78.132.0/24,no-resolve
 IP-CIDR,154.72.47.0/24,no-resolve
-IP-CIDR,180.101.0.0/20,no-resolve
+IP-CIDR,180.101.0.0/21,no-resolve
+IP-CIDR,180.101.10.0/23,no-resolve
+IP-CIDR,180.101.12.0/22,no-resolve
 IP-CIDR,180.101.17.0/24,no-resolve
 IP-CIDR,180.101.18.0/24,no-resolve
+IP-CIDR,180.101.8.0/24,no-resolve
 IP-CIDR,180.103.56.0/24,no-resolve
 IP-CIDR,180.103.64.0/23,no-resolve
 IP-CIDR,182.140.254.0/23,no-resolve

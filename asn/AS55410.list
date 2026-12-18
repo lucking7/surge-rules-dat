@@ -1,6 +1,10 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS55410.json
-# Status: complete; emitted: 403; unsupported: 0
+# Status: complete; emitted: 412; unsupported: 0
+IP-CIDR,1.187.36.0/22,no-resolve
+IP-CIDR,1.187.40.0/21,no-resolve
+IP-CIDR,1.187.48.0/21,no-resolve
+IP-CIDR,1.187.56.0/23,no-resolve
 IP-CIDR,103.29.44.0/22,no-resolve
 IP-CIDR,103.75.251.0/24,no-resolve
 IP-CIDR,104.113.240.0/22,no-resolve
@@ -31,6 +35,8 @@ IP-CIDR,124.247.240.0/22,no-resolve
 IP-CIDR,124.247.244.0/23,no-resolve
 IP-CIDR,124.247.247.0/24,no-resolve
 IP-CIDR,124.247.248.0/24,no-resolve
+IP-CIDR,124.247.251.0/24,no-resolve
+IP-CIDR,144.48.54.0/23,no-resolve
 IP-CIDR,167.160.100.0/22,no-resolve
 IP-CIDR,167.160.104.0/21,no-resolve
 IP-CIDR,167.160.112.0/22,no-resolve
@@ -118,6 +124,7 @@ IP-CIDR,45.116.105.0/24,no-resolve
 IP-CIDR,45.116.106.0/23,no-resolve
 IP-CIDR,45.156.159.0/24,no-resolve
 IP-CIDR,45.85.190.0/24,no-resolve
+IP-CIDR,62.101.162.0/23,no-resolve
 IP-CIDR,62.169.140.0/22,no-resolve
 IP-CIDR,65.38.101.0/24,no-resolve
 IP-CIDR,65.38.113.0/24,no-resolve
@@ -349,6 +356,8 @@ IP-CIDR6,2402:8100:3212::/47,no-resolve
 IP-CIDR6,2402:8100:3214::/46,no-resolve
 IP-CIDR6,2402:8100:3218::/45,no-resolve
 IP-CIDR6,2402:8100:3220::/43,no-resolve
+IP-CIDR6,2402:8100:33a0::/43,no-resolve
+IP-CIDR6,2402:8100:33c0::/43,no-resolve
 IP-CIDR6,2402:8100:34b0::/44,no-resolve
 IP-CIDR6,2402:8100:34c0::/42,no-resolve
 IP-CIDR6,2402:8100:3500::/40,no-resolve

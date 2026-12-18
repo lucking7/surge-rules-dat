@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS132116.json
-# Status: complete; emitted: 71; unsupported: 0
+# Status: complete; emitted: 74; unsupported: 0
 IP-CIDR,103.100.5.0/24,no-resolve
 IP-CIDR,103.100.6.0/23,no-resolve
 IP-CIDR,103.102.147.0/24,no-resolve
@@ -41,8 +41,9 @@ IP-CIDR,103.43.32.0/24,no-resolve
 IP-CIDR,103.55.62.0/24,no-resolve
 IP-CIDR,103.68.20.0/24,no-resolve
 IP-CIDR,103.68.22.0/23,no-resolve
-IP-CIDR,103.69.24.0/22,no-resolve
+IP-CIDR,103.69.24.0/23,no-resolve
 IP-CIDR,103.69.244.0/22,no-resolve
+IP-CIDR,103.69.26.0/24,no-resolve
 IP-CIDR,103.70.80.0/22,no-resolve
 IP-CIDR,119.42.56.0/22,no-resolve
 IP-CIDR,157.119.80.0/23,no-resolve
@@ -68,6 +69,8 @@ IP-CIDR6,2405:e100:12::/48,no-resolve
 IP-CIDR6,2405:e100:14::/46,no-resolve
 IP-CIDR6,2405:e100:18::/46,no-resolve
 IP-CIDR6,2405:e100:2::/48,no-resolve
+IP-CIDR6,2405:e100:6::/48,no-resolve
+IP-CIDR6,2405:e100:8::/47,no-resolve
 IP-CIDR6,2405:e100::/47,no-resolve
 IP-CIDR6,2405:e100:b::/48,no-resolve
 IP-CIDR6,2405:e100:c::/48,no-resolve

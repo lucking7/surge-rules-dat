@@ -10,7 +10,6 @@ IP-CIDR,181.119.128.0/19,no-resolve
 IP-CIDR,181.119.160.0/20,no-resolve
 IP-CIDR,181.119.191.0/24,no-resolve
 IP-CIDR,181.119.196.0/22,no-resolve
-IP-CIDR,181.119.235.0/24,no-resolve
 IP-CIDR,181.119.237.0/24,no-resolve
 IP-CIDR,181.119.239.0/24,no-resolve
 IP-CIDR,181.119.240.0/21,no-resolve
@@ -50,12 +49,10 @@ IP-CIDR,190.60.64.0/18,no-resolve
 IP-CIDR,190.61.0.0/20,no-resolve
 IP-CIDR,190.61.132.0/22,no-resolve
 IP-CIDR,190.61.136.0/22,no-resolve
-IP-CIDR,190.61.140.0/24,no-resolve
 IP-CIDR,190.61.144.0/21,no-resolve
 IP-CIDR,190.61.154.0/23,no-resolve
 IP-CIDR,190.61.156.0/22,no-resolve
 IP-CIDR,190.61.16.0/22,no-resolve
-IP-CIDR,190.61.161.0/24,no-resolve
 IP-CIDR,190.61.163.0/24,no-resolve
 IP-CIDR,190.61.164.0/22,no-resolve
 IP-CIDR,190.61.168.0/21,no-resolve
@@ -94,7 +91,10 @@ IP-CIDR,201.217.192.0/19,no-resolve
 IP-CIDR,216.241.0.0/19,no-resolve
 IP-CIDR6,2607:5580::/32,no-resolve
 IP-CIDR6,2620:107:9064::/48,no-resolve
-IP-CIDR6,2800:c00::/32,no-resolve
+IP-CIDR6,2800:c00:2000::/35,no-resolve
+IP-CIDR6,2800:c00:4000::/34,no-resolve
+IP-CIDR6,2800:c00:8000::/33,no-resolve
+IP-CIDR6,2800:c00::/36,no-resolve
 IP-CIDR6,2801:0:3b0::/48,no-resolve
 IP-CIDR6,2801:115::/44,no-resolve
 IP-CIDR6,2801:154::/42,no-resolve

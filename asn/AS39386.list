@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS39386.json
-# Status: complete; emitted: 342; unsupported: 0
+# Status: complete; emitted: 352; unsupported: 0
 IP-CIDR,159.0.184.0/24,no-resolve
 IP-CIDR,178.86.50.0/24,no-resolve
 IP-CIDR,193.19.244.0/24,no-resolve
@@ -20,7 +20,23 @@ IP-CIDR,84.235.56.0/24,no-resolve
 IP-CIDR,84.235.79.0/24,no-resolve
 IP-CIDR,84.235.94.0/23,no-resolve
 IP-CIDR,84.235.96.0/22,no-resolve
-IP-CIDR6,2001:16a0::/31,no-resolve
+IP-CIDR6,2001:16a0:4000::/35,no-resolve
+IP-CIDR6,2001:16a0:6001::/48,no-resolve
+IP-CIDR6,2001:16a0:6002::/47,no-resolve
+IP-CIDR6,2001:16a0:6004::/46,no-resolve
+IP-CIDR6,2001:16a0:6008::/45,no-resolve
+IP-CIDR6,2001:16a0:6010::/44,no-resolve
+IP-CIDR6,2001:16a0:6020::/43,no-resolve
+IP-CIDR6,2001:16a0:6040::/42,no-resolve
+IP-CIDR6,2001:16a0:6080::/41,no-resolve
+IP-CIDR6,2001:16a0:6100::/40,no-resolve
+IP-CIDR6,2001:16a0:6200::/39,no-resolve
+IP-CIDR6,2001:16a0:6400::/38,no-resolve
+IP-CIDR6,2001:16a0:6800::/37,no-resolve
+IP-CIDR6,2001:16a0:7000::/36,no-resolve
+IP-CIDR6,2001:16a0:8000::/33,no-resolve
+IP-CIDR6,2001:16a0::/34,no-resolve
+IP-CIDR6,2001:16a1::/32,no-resolve
 IP-CIDR6,2001:16a2:1000::/36,no-resolve
 IP-CIDR6,2001:16a2:100::/40,no-resolve
 IP-CIDR6,2001:16a2:16::/47,no-resolve
@@ -101,14 +117,7 @@ IP-CIDR6,2001:16a2:baae::/48,no-resolve
 IP-CIDR6,2001:16a2:bab0::/44,no-resolve
 IP-CIDR6,2001:16a2:bac0::/42,no-resolve
 IP-CIDR6,2001:16a2:bb00::/40,no-resolve
-IP-CIDR6,2001:16a2:bc00::/43,no-resolve
-IP-CIDR6,2001:16a2:bc20::/44,no-resolve
-IP-CIDR6,2001:16a2:bc30::/45,no-resolve
-IP-CIDR6,2001:16a2:bc38::/47,no-resolve
-IP-CIDR6,2001:16a2:bc3b::/48,no-resolve
-IP-CIDR6,2001:16a2:bc3d::/48,no-resolve
-IP-CIDR6,2001:16a2:bc3e::/47,no-resolve
-IP-CIDR6,2001:16a2:bc40::/42,no-resolve
+IP-CIDR6,2001:16a2:bc00::/41,no-resolve
 IP-CIDR6,2001:16a2:bc80::/46,no-resolve
 IP-CIDR6,2001:16a2:bc84::/47,no-resolve
 IP-CIDR6,2001:16a2:bc86::/48,no-resolve
@@ -144,8 +153,8 @@ IP-CIDR6,2001:16a2:be14::/47,no-resolve
 IP-CIDR6,2001:16a2:be16::/48,no-resolve
 IP-CIDR6,2001:16a2:be1a::/48,no-resolve
 IP-CIDR6,2001:16a2:be1e::/48,no-resolve
-IP-CIDR6,2001:16a2:be21::/48,no-resolve
-IP-CIDR6,2001:16a2:be22::/47,no-resolve
+IP-CIDR6,2001:16a2:be20::/47,no-resolve
+IP-CIDR6,2001:16a2:be23::/48,no-resolve
 IP-CIDR6,2001:16a2:be24::/46,no-resolve
 IP-CIDR6,2001:16a2:be28::/45,no-resolve
 IP-CIDR6,2001:16a2:be30::/44,no-resolve
@@ -213,8 +222,9 @@ IP-CIDR6,2001:16a3:1110::/45,no-resolve
 IP-CIDR6,2001:16a3:1118::/46,no-resolve
 IP-CIDR6,2001:16a3:111c::/47,no-resolve
 IP-CIDR6,2001:16a3:1200::/40,no-resolve
-IP-CIDR6,2001:16a3:135f::/48,no-resolve
-IP-CIDR6,2001:16a3:1360::/43,no-resolve
+IP-CIDR6,2001:16a3:1366::/47,no-resolve
+IP-CIDR6,2001:16a3:1368::/45,no-resolve
+IP-CIDR6,2001:16a3:1370::/44,no-resolve
 IP-CIDR6,2001:16a3:1380::/41,no-resolve
 IP-CIDR6,2001:16a3:1400::/38,no-resolve
 IP-CIDR6,2001:16a3:1800::/37,no-resolve
@@ -257,7 +267,7 @@ IP-CIDR6,2001:16a3:2132::/48,no-resolve
 IP-CIDR6,2001:16a3:2177::/48,no-resolve
 IP-CIDR6,2001:16a3:2178::/47,no-resolve
 IP-CIDR6,2001:16a3:217e::/48,no-resolve
-IP-CIDR6,2001:16a3:224a::/47,no-resolve
+IP-CIDR6,2001:16a3:224b::/48,no-resolve
 IP-CIDR6,2001:16a3:224c::/46,no-resolve
 IP-CIDR6,2001:16a3:2250::/44,no-resolve
 IP-CIDR6,2001:16a3:2260::/43,no-resolve
