@@ -95,7 +95,7 @@ def validate(output, cli=None):
         raise ValueError("unsupported report count mismatch")
     if deduplicated != manifest["summary"]["deduplicated_rules"] or source_total != manifest["summary"]["source_rules"]:
         raise ValueError("source accounting mismatch")
-    merged_files = manifest.get("merged_files", [])
+    merged_files = manifest["merged_files"]
     merged_total = 0
     groups = geo_lite_groups(manifest["files"])
     expected_merged = {"geo-lite/" + name for name in groups}
@@ -127,7 +127,7 @@ def validate(output, cli=None):
         if cli:
             unique_rules.update(rules)
         merged_total += len(rules)
-    if len(merged_files) != manifest["summary"].get("merged_rule_sets", 0) or merged_total != manifest["summary"].get("merged_rules", 0):
+    if len(merged_files) != manifest["summary"]["merged_rule_sets"] or merged_total != manifest["summary"]["merged_rules"]:
         raise ValueError("merged summary count mismatch")
     actual = {p.relative_to(output).as_posix() for p in output.rglob("*.list")}
     if actual != expected:

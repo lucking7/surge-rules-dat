@@ -11,7 +11,6 @@ import re
 import subprocess
 import tarfile
 import tempfile
-import urllib.error
 import urllib.request
 
 UPSTREAM = "MetaCubeX/meta-rules-dat"
