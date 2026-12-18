@@ -59,7 +59,6 @@ def convert_rules(data):
         if not any(rule.values()):
             raise ValueError("rule must contain at least one nonempty match condition")
         # sing-box ORs these supported domain and destination IP conditions.
-        # Fields from other matcher groups are rejected above, not flattened.
         for key in sorted(rule):
             for value in values(rule[key]):
                 if not value or any(c in value for c in "\r\n\x00"):

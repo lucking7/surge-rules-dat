@@ -220,7 +220,6 @@ class GeoLiteMergeTests(SnapshotFixture, unittest.TestCase):
             self.assertEqual(merged["geo-lite/cn.list"]["unsupported"], 1)
             self.assertEqual(read_rules(root / "output/geo-lite/openai.list"), ["DOMAIN,chat.example.com"])
             self.assertEqual(read_rules(root / "output/geo-lite/jp.list"), ["IP-CIDR6,2001:db8::/32,no-resolve"])
-            # Derived rules never count twice as upstream rules or regex records.
             self.assertEqual(manifest["summary"]["rule_sets"], 6)
             self.assertEqual(manifest["summary"]["source_rules"], 8)
             self.assertEqual(manifest["summary"]["unsupported_rules"], 2)
