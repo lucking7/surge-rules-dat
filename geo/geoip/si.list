@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/si.json
-# Status: complete; emitted: 1570; unsupported: 0
+# Status: complete; emitted: 1576; unsupported: 0
 IP-CIDR,102.220.160.0/22,no-resolve
 IP-CIDR,103.225.128.0/24,no-resolve
 IP-CIDR,103.52.27.64/26,no-resolve
@@ -357,6 +357,7 @@ IP-CIDR,192.109.172.0/24,no-resolve
 IP-CIDR,192.109.196.0/24,no-resolve
 IP-CIDR,192.109.203.0/24,no-resolve
 IP-CIDR,192.109.208.0/24,no-resolve
+IP-CIDR,192.119.172.0/22,no-resolve
 IP-CIDR,192.144.35.0/24,no-resolve
 IP-CIDR,192.160.15.0/24,no-resolve
 IP-CIDR,192.207.46.0/24,no-resolve
@@ -429,6 +430,7 @@ IP-CIDR,193.28.146.0/24,no-resolve
 IP-CIDR,193.28.43.0/24,no-resolve
 IP-CIDR,193.28.51.0/24,no-resolve
 IP-CIDR,193.28.54.0/24,no-resolve
+IP-CIDR,193.29.225.0/24,no-resolve
 IP-CIDR,193.3.59.0/24,no-resolve
 IP-CIDR,193.35.111.0/24,no-resolve
 IP-CIDR,193.36.40.0/24,no-resolve
@@ -699,7 +701,7 @@ IP-CIDR,213.250.0.0/18,no-resolve
 IP-CIDR,213.253.100.0/23,no-resolve
 IP-CIDR,213.253.125.0/24,no-resolve
 IP-CIDR,213.253.126.0/24,no-resolve
-IP-CIDR,213.253.64.0/19,no-resolve
+IP-CIDR,213.253.80.0/20,no-resolve
 IP-CIDR,213.253.98.0/24,no-resolve
 IP-CIDR,213.5.112.0/21,no-resolve
 IP-CIDR,217.61.252.0/24,no-resolve
@@ -817,6 +819,10 @@ IP-CIDR,62.84.16.0/23,no-resolve
 IP-CIDR,62.84.224.0/20,no-resolve
 IP-CIDR,63.141.50.0/24,no-resolve
 IP-CIDR,67.221.248.0/23,no-resolve
+IP-CIDR,69.195.189.82/31,no-resolve
+IP-CIDR,69.195.189.84/30,no-resolve
+IP-CIDR,69.195.189.88/30,no-resolve
+IP-CIDR,69.195.189.92/31,no-resolve
 IP-CIDR,72.14.201.98/32,no-resolve
 IP-CIDR,75.125.114.0/24,no-resolve
 IP-CIDR,77.111.0.0/18,no-resolve
@@ -828,7 +834,6 @@ IP-CIDR,78.153.32.0/19,no-resolve
 IP-CIDR,80.120.167.22/32,no-resolve
 IP-CIDR,80.246.224.0/23,no-resolve
 IP-CIDR,80.246.228.0/23,no-resolve
-IP-CIDR,80.246.231.0/24,no-resolve
 IP-CIDR,80.246.232.0/21,no-resolve
 IP-CIDR,80.253.96.128/29,no-resolve
 IP-CIDR,80.65.160.0/21,no-resolve
@@ -1314,6 +1319,7 @@ IP-CIDR6,2400:52e0::/48,no-resolve
 IP-CIDR6,2400:cb00:1254::/48,no-resolve
 IP-CIDR6,2401:3620:232:ca::/64,no-resolve
 IP-CIDR6,2604:ea80:6600::/40,no-resolve
+IP-CIDR6,2605:59c7:a000:414::/64,no-resolve
 IP-CIDR6,2605:e440:36::/48,no-resolve
 IP-CIDR6,2606:40:2190:8000::/54,no-resolve
 IP-CIDR6,2606:40:219c:c000::/54,no-resolve

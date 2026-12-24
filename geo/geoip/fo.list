@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/fo.json
-# Status: complete; emitted: 119; unsupported: 0
+# Status: complete; emitted: 121; unsupported: 0
 IP-CIDR,104.28.105.6/31,no-resolve
 IP-CIDR,104.28.174.68/30,no-resolve
 IP-CIDR,104.28.174.72/30,no-resolve
@@ -25,6 +25,7 @@ IP-CIDR,104.29.199.120/31,no-resolve
 IP-CIDR,136.22.122.144/29,no-resolve
 IP-CIDR,136.22.123.144/29,no-resolve
 IP-CIDR,136.23.5.98/32,no-resolve
+IP-CIDR,136.23.7.178/32,no-resolve
 IP-CIDR,140.248.40.22/31,no-resolve
 IP-CIDR,140.248.57.73/32,no-resolve
 IP-CIDR,140.248.58.73/32,no-resolve
@@ -56,6 +57,7 @@ IP-CIDR,217.172.80.0/20,no-resolve
 IP-CIDR,46.227.112.0/21,no-resolve
 IP-CIDR,5.62.60.133/32,no-resolve
 IP-CIDR,5.62.60.134/31,no-resolve
+IP-CIDR,69.195.175.32/31,no-resolve
 IP-CIDR,80.77.128.0/20,no-resolve
 IP-CIDR,81.18.224.0/20,no-resolve
 IP-CIDR,81.25.176.0/20,no-resolve
@@ -71,10 +73,12 @@ IP-CIDR6,2001:470:d:6c5::/64,no-resolve
 IP-CIDR6,2401:3620:232:53::/64,no-resolve
 IP-CIDR6,2604:ca00:188:8000::/49,no-resolve
 IP-CIDR6,2604:ca00:198:8000::/49,no-resolve
+IP-CIDR6,2605:59c7:a000:208::/64,no-resolve
 IP-CIDR6,2606:40:2224:2000::/54,no-resolve
 IP-CIDR6,2606:40:22c0:4000::/54,no-resolve
 IP-CIDR6,2606:40:2302::/54,no-resolve
 IP-CIDR6,2606:40:2385:8800::/54,no-resolve
+IP-CIDR6,2606:40:238e:c800::/54,no-resolve
 IP-CIDR6,2606:40:e8:b800::/54,no-resolve
 IP-CIDR6,2606:54c0:3198::/45,no-resolve
 IP-CIDR6,2606:54c1:1:1da::/64,no-resolve
@@ -87,9 +91,7 @@ IP-CIDR6,2a02:26f7:d084:4000::/64,no-resolve
 IP-CIDR6,2a02:26f7:d084:cd80::/63,no-resolve
 IP-CIDR6,2a02:26f7:d084:cd82::/64,no-resolve
 IP-CIDR6,2a02:26f7:d085:4000::/64,no-resolve
-IP-CIDR6,2a02:26f7:d088:4000::/64,no-resolve
-IP-CIDR6,2a02:26f7:d088:cd80::/63,no-resolve
-IP-CIDR6,2a02:26f7:d088:cd82::/64,no-resolve
+IP-CIDR6,2a02:26f7:d088::/48,no-resolve
 IP-CIDR6,2a02:26f7:d089:4000::/64,no-resolve
 IP-CIDR6,2a02:e90::/29,no-resolve
 IP-CIDR6,2a03:ee00::/32,no-resolve
