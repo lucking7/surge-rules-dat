@@ -1,17 +1,19 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS45271.json
-# Status: complete; emitted: 388; unsupported: 0
-IP-CIDR,1.187.0.0/20,no-resolve
-IP-CIDR,1.187.112.0/22,no-resolve
+# Status: complete; emitted: 389; unsupported: 0
+IP-CIDR,1.187.0.0/19,no-resolve
+IP-CIDR,1.187.112.0/21,no-resolve
 IP-CIDR,1.187.144.0/20,no-resolve
-IP-CIDR,1.187.16.0/23,no-resolve
 IP-CIDR,1.187.160.0/20,no-resolve
 IP-CIDR,1.187.180.0/22,no-resolve
 IP-CIDR,1.187.184.0/21,no-resolve
 IP-CIDR,1.187.212.0/22,no-resolve
 IP-CIDR,1.187.216.0/21,no-resolve
 IP-CIDR,1.187.224.0/20,no-resolve
-IP-CIDR,1.187.64.0/20,no-resolve
+IP-CIDR,1.187.32.0/22,no-resolve
+IP-CIDR,1.187.58.0/23,no-resolve
+IP-CIDR,1.187.60.0/22,no-resolve
+IP-CIDR,1.187.64.0/19,no-resolve
 IP-CIDR,106.66.24.0/23,no-resolve
 IP-CIDR,106.66.26.0/24,no-resolve
 IP-CIDR,106.66.28.0/23,no-resolve
@@ -189,7 +191,7 @@ IP-CIDR6,2402:8100:20e1::/48,no-resolve
 IP-CIDR6,2402:8100:20e2::/47,no-resolve
 IP-CIDR6,2402:8100:20e4::/46,no-resolve
 IP-CIDR6,2402:8100:20e8::/48,no-resolve
-IP-CIDR6,2402:8100:20ea::/47,no-resolve
+IP-CIDR6,2402:8100:20ea::/48,no-resolve
 IP-CIDR6,2402:8100:20ec::/46,no-resolve
 IP-CIDR6,2402:8100:20f0::/46,no-resolve
 IP-CIDR6,2402:8100:20f5::/48,no-resolve
@@ -224,7 +226,7 @@ IP-CIDR6,2402:8100:2521::/48,no-resolve
 IP-CIDR6,2402:8100:2522::/48,no-resolve
 IP-CIDR6,2402:8100:2524::/46,no-resolve
 IP-CIDR6,2402:8100:2528::/45,no-resolve
-IP-CIDR6,2402:8100:2600::/42,no-resolve
+IP-CIDR6,2402:8100:2620::/43,no-resolve
 IP-CIDR6,2402:8100:2640::/43,no-resolve
 IP-CIDR6,2402:8100:2678::/46,no-resolve
 IP-CIDR6,2402:8100:2680::/46,no-resolve
@@ -344,12 +346,11 @@ IP-CIDR6,2402:8100:320c::/48,no-resolve
 IP-CIDR6,2402:8100:3211::/48,no-resolve
 IP-CIDR6,2402:8100:3240::/42,no-resolve
 IP-CIDR6,2402:8100:3280::/41,no-resolve
-IP-CIDR6,2402:8100:3300::/41,no-resolve
-IP-CIDR6,2402:8100:3380::/43,no-resolve
-IP-CIDR6,2402:8100:33e0::/43,no-resolve
+IP-CIDR6,2402:8100:3300::/40,no-resolve
 IP-CIDR6,2402:8100:3400::/41,no-resolve
 IP-CIDR6,2402:8100:3480::/43,no-resolve
 IP-CIDR6,2402:8100:34a0::/44,no-resolve
+IP-CIDR6,2402:8100:3540::/42,no-resolve
 IP-CIDR6,2402:8100:3702::/48,no-resolve
 IP-CIDR6,2402:8100:3710::/48,no-resolve
 IP-CIDR6,2402:8100:3840::/46,no-resolve

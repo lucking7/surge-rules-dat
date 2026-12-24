@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS53356.json
-# Status: complete; emitted: 174; unsupported: 0
+# Status: complete; emitted: 165; unsupported: 0
 IP-CIDR,103.144.176.0/23,no-resolve
 IP-CIDR,103.244.222.0/24,no-resolve
 IP-CIDR,103.248.151.0/24,no-resolve
@@ -22,6 +22,7 @@ IP-CIDR,153.79.94.0/23,no-resolve
 IP-CIDR,158.51.113.0/24,no-resolve
 IP-CIDR,159.253.5.0/24,no-resolve
 IP-CIDR,161.129.60.0/24,no-resolve
+IP-CIDR,162.35.80.0/21,no-resolve
 IP-CIDR,162.35.92.0/22,no-resolve
 IP-CIDR,163.5.131.0/24,no-resolve
 IP-CIDR,163.5.231.0/24,no-resolve
@@ -33,6 +34,7 @@ IP-CIDR,195.62.20.0/23,no-resolve
 IP-CIDR,199.188.236.0/24,no-resolve
 IP-CIDR,199.48.183.0/24,no-resolve
 IP-CIDR,204.14.79.0/24,no-resolve
+IP-CIDR,206.123.142.0/24,no-resolve
 IP-CIDR,206.83.40.0/23,no-resolve
 IP-CIDR,209.178.238.0/24,no-resolve
 IP-CIDR,213.145.88.0/24,no-resolve
@@ -73,8 +75,6 @@ IP-CIDR,85.153.52.0/22,no-resolve
 IP-CIDR,92.113.224.0/24,no-resolve
 IP-CIDR,95.135.42.0/24,no-resolve
 IP-CIDR,95.173.36.0/22,no-resolve
-IP-CIDR6,2403:ad80:5016::/48,no-resolve
-IP-CIDR6,2403:ad80:5019::/48,no-resolve
 IP-CIDR6,2602:f90c::/40,no-resolve
 IP-CIDR6,2602:f91e::/40,no-resolve
 IP-CIDR6,2602:f92d::/40,no-resolve
@@ -90,7 +90,7 @@ IP-CIDR6,2602:fe13:fc3::/48,no-resolve
 IP-CIDR6,2602:fe13:fc4::/47,no-resolve
 IP-CIDR6,2602:fe13:fc6::/48,no-resolve
 IP-CIDR6,2602:fed2:3e9::/48,no-resolve
-IP-CIDR6,2602:fed2:3ec::/47,no-resolve
+IP-CIDR6,2602:fed2:3ec::/48,no-resolve
 IP-CIDR6,2602:fed2:3ee::/48,no-resolve
 IP-CIDR6,2602:fed2:4000::/36,no-resolve
 IP-CIDR6,2602:fed2:7083::/48,no-resolve
@@ -103,7 +103,7 @@ IP-CIDR6,2602:fed2:7113::/48,no-resolve
 IP-CIDR6,2602:fed2:711d::/48,no-resolve
 IP-CIDR6,2602:fed2:7120::/48,no-resolve
 IP-CIDR6,2602:fed2:7126::/48,no-resolve
-IP-CIDR6,2602:fed2:7129::/48,no-resolve
+IP-CIDR6,2602:fed2:7128::/47,no-resolve
 IP-CIDR6,2602:fed2:712d::/48,no-resolve
 IP-CIDR6,2602:fed2:712e::/48,no-resolve
 IP-CIDR6,2602:fed2:7181::/48,no-resolve
@@ -140,13 +140,7 @@ IP-CIDR6,2602:fed2:fe0::/44,no-resolve
 IP-CIDR6,2602:ffb1:101::/48,no-resolve
 IP-CIDR6,2620:13a:c000::/40,no-resolve
 IP-CIDR6,2a05:8500::/29,no-resolve
-IP-CIDR6,2a09:342::/32,no-resolve
-IP-CIDR6,2a09:346::/32,no-resolve
-IP-CIDR6,2a0c:a584::/32,no-resolve
-IP-CIDR6,2a0c:a586::/32,no-resolve
 IP-CIDR6,2a0d:5100::/29,no-resolve
-IP-CIDR6,2a0d:af04::/30,no-resolve
-IP-CIDR6,2a0f:1084::/30,no-resolve
 IP-CIDR6,2a0f:9400:1000::/36,no-resolve
 IP-CIDR6,2a0f:9400:6106::/48,no-resolve
 IP-CIDR6,2a0f:9400:6109::/48,no-resolve
@@ -158,7 +152,6 @@ IP-CIDR6,2a0f:9400:6931::/48,no-resolve
 IP-CIDR6,2a0f:9400:6932::/48,no-resolve
 IP-CIDR6,2a0f:9400:6936::/48,no-resolve
 IP-CIDR6,2a0f:9400:6a00::/40,no-resolve
-IP-CIDR6,2a0f:9400:6c20::/43,no-resolve
 IP-CIDR6,2a0f:9400:6d00::/40,no-resolve
 IP-CIDR6,2a0f:9400:6e00::/40,no-resolve
 IP-CIDR6,2a0f:9400:7000::/40,no-resolve
@@ -173,5 +166,3 @@ IP-CIDR6,2a0f:9400:8024::/48,no-resolve
 IP-CIDR6,2a0f:9400:80::/48,no-resolve
 IP-CIDR6,2a0f:9400:9000::/40,no-resolve
 IP-CIDR6,2a0f:9400:fa0::/43,no-resolve
-IP-CIDR6,2a0f:9cc4::/30,no-resolve
-IP-CIDR6,2a0f:a784::/30,no-resolve

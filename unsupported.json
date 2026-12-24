@@ -1,10 +1,196 @@
 {
-  "upstream_sha": "ad7082396dd63ecd61c7c2c33e2372a34b3589cc",
+  "upstream_sha": "1e88febd5c6f3f472ade3d6d0e4b5002e1113261",
   "rules": [
+    {
+      "source": "geo-lite/geosite/cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/cn.json",
+      "field": "domain_regex",
+      "value": "^.+-mihayo\\.akamaized\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/cn@cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/cn@cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/cn@cn.json",
+      "field": "domain_regex",
+      "value": "^.+-mihayo\\.akamaized\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/google.json",
+      "field": "domain_regex",
+      "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/google.json",
+      "field": "domain_regex",
+      "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/google@cn.json",
+      "field": "domain_regex",
+      "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/google@cn.json",
+      "field": "domain_regex",
+      "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/netflix.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/netflix.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/netflix.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/netflix.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/openai.json",
+      "field": "domain_regex",
+      "value": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
     {
       "source": "geo-lite/geosite/private.json",
       "field": "domain_regex",
       "value": "^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxy.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxy.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxy.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxy.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "^[0-9]+vod-adaptive\\.akamaized\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "^epicgames-download\\d\\.akamaized\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "^ewcdn[0-9]+\\.nowe\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia.json",
+      "field": "domain_regex",
+      "value": "^hses[1-7]?\\.akamaized\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia@cn.json",
+      "field": "domain_regex",
+      "value": "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxymedia@cn.json",
+      "field": "domain_regex",
+      "value": "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
@@ -1271,6 +1457,42 @@
       "source": "geo/geosite/cavporn.json",
       "field": "domain_regex",
       "value": "(^|\\.)cav1(0[2-9]|1[0-9])\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/cn.json",
+      "field": "domain_regex",
+      "value": "^.+-mihayo\\.akamaized\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/cn@cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/cn@cn.json",
+      "field": "domain_regex",
+      "value": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/cn@cn.json",
+      "field": "domain_regex",
+      "value": "^.+-mihayo\\.akamaized\\.net$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {

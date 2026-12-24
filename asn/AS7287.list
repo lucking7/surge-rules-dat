@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS7287.json
-# Status: complete; emitted: 331; unsupported: 0
+# Status: complete; emitted: 326; unsupported: 0
 IP-CIDR,107.103.104.0/22,no-resolve
 IP-CIDR,107.103.108.0/23,no-resolve
 IP-CIDR,107.103.111.0/24,no-resolve
@@ -223,7 +223,7 @@ IP-CIDR,216.102.112.0/22,no-resolve
 IP-CIDR,216.102.124.0/22,no-resolve
 IP-CIDR,216.103.204.0/22,no-resolve
 IP-CIDR,216.103.228.0/22,no-resolve
-IP-CIDR,216.103.240.0/23,no-resolve
+IP-CIDR,216.103.240.0/24,no-resolve
 IP-CIDR,216.103.243.0/24,no-resolve
 IP-CIDR,216.61.116.0/22,no-resolve
 IP-CIDR,216.61.164.0/22,no-resolve
@@ -253,7 +253,6 @@ IP-CIDR,99.159.176.0/20,no-resolve
 IP-CIDR6,2606:ae00:1000::/48,no-resolve
 IP-CIDR6,2606:ae00:2044::/48,no-resolve
 IP-CIDR6,2606:ae00:41f0::/44,no-resolve
-IP-CIDR6,2606:ae00:4200::/43,no-resolve
 IP-CIDR6,2606:ae00:4350::/44,no-resolve
 IP-CIDR6,2606:ae00:4360::/44,no-resolve
 IP-CIDR6,2606:ae00:4390::/44,no-resolve
@@ -271,8 +270,6 @@ IP-CIDR6,2606:ae00:6a80::/42,no-resolve
 IP-CIDR6,2606:ae00:6b00::/42,no-resolve
 IP-CIDR6,2606:ae00:6c00::/40,no-resolve
 IP-CIDR6,2606:ae00:6df0::/44,no-resolve
-IP-CIDR6,2606:ae00:6e00::/42,no-resolve
-IP-CIDR6,2606:ae00:6e80::/42,no-resolve
 IP-CIDR6,2606:ae00:7080::/44,no-resolve
 IP-CIDR6,2606:ae00:7100::/43,no-resolve
 IP-CIDR6,2606:ae00:71e4::/46,no-resolve
@@ -281,10 +278,8 @@ IP-CIDR6,2606:ae00:7500::/41,no-resolve
 IP-CIDR6,2606:ae00:7680::/41,no-resolve
 IP-CIDR6,2606:ae00:7980::/42,no-resolve
 IP-CIDR6,2606:ae00:79c0::/43,no-resolve
-IP-CIDR6,2606:ae00:7a20::/43,no-resolve
 IP-CIDR6,2606:ae00:7a40::/42,no-resolve
 IP-CIDR6,2606:ae00:7a82::/47,no-resolve
-IP-CIDR6,2606:ae00:7a84::/47,no-resolve
 IP-CIDR6,2606:ae00:7a90::/44,no-resolve
 IP-CIDR6,2606:ae00:7aa0::/43,no-resolve
 IP-CIDR6,2606:ae00:7ac0::/44,no-resolve
@@ -303,7 +298,7 @@ IP-CIDR6,2606:ae00:a4a0::/44,no-resolve
 IP-CIDR6,2606:ae00:ac00::/42,no-resolve
 IP-CIDR6,2606:ae00:ac80::/42,no-resolve
 IP-CIDR6,2606:ae00:b1a0::/44,no-resolve
-IP-CIDR6,2606:ae00:b1d0::/44,no-resolve
+IP-CIDR6,2606:ae00:b1d0::/45,no-resolve
 IP-CIDR6,2606:ae00:b1e0::/45,no-resolve
 IP-CIDR6,2606:ae00:b1f0::/45,no-resolve
 IP-CIDR6,2606:ae00:b300::/42,no-resolve

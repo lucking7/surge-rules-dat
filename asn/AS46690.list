@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS46690.json
-# Status: complete; emitted: 1920; unsupported: 0
+# Status: complete; emitted: 1946; unsupported: 0
 IP-CIDR,107.191.136.0/23,no-resolve
 IP-CIDR,32.208.0.0/18,no-resolve
 IP-CIDR,32.208.128.0/20,no-resolve
@@ -142,6 +142,18 @@ IP-CIDR,32.215.24.0/21,no-resolve
 IP-CIDR,32.215.32.0/19,no-resolve
 IP-CIDR,32.215.64.0/18,no-resolve
 IP-CIDR,32.216.0.0/19,no-resolve
+IP-CIDR,32.216.104.0/23,no-resolve
+IP-CIDR,32.216.106.0/24,no-resolve
+IP-CIDR,32.216.107.0/25,no-resolve
+IP-CIDR,32.216.107.128/28,no-resolve
+IP-CIDR,32.216.107.144/29,no-resolve
+IP-CIDR,32.216.107.152/30,no-resolve
+IP-CIDR,32.216.107.156/31,no-resolve
+IP-CIDR,32.216.107.159/32,no-resolve
+IP-CIDR,32.216.107.160/27,no-resolve
+IP-CIDR,32.216.107.192/26,no-resolve
+IP-CIDR,32.216.108.0/22,no-resolve
+IP-CIDR,32.216.112.0/20,no-resolve
 IP-CIDR,32.216.128.0/19,no-resolve
 IP-CIDR,32.216.160.0/22,no-resolve
 IP-CIDR,32.216.164.0/25,no-resolve
@@ -287,7 +299,7 @@ IP-CIDR,32.216.90.232/29,no-resolve
 IP-CIDR,32.216.90.240/28,no-resolve
 IP-CIDR,32.216.91.0/24,no-resolve
 IP-CIDR,32.216.92.0/22,no-resolve
-IP-CIDR,32.216.96.0/19,no-resolve
+IP-CIDR,32.216.96.0/21,no-resolve
 IP-CIDR,32.217.0.0/21,no-resolve
 IP-CIDR,32.217.12.0/24,no-resolve
 IP-CIDR,32.217.128.0/19,no-resolve
@@ -1882,15 +1894,29 @@ IP-CIDR6,2605:d580:1414:2000::/51,no-resolve
 IP-CIDR6,2605:d580:1414:200::/55,no-resolve
 IP-CIDR6,2605:d580:1414:4000::/50,no-resolve
 IP-CIDR6,2605:d580:1414:400::/54,no-resolve
-IP-CIDR6,2605:d580:1414:8000::/49,no-resolve
+IP-CIDR6,2605:d580:1414:8000::/52,no-resolve
 IP-CIDR6,2605:d580:1414:800::/53,no-resolve
 IP-CIDR6,2605:d580:1414:80::/59,no-resolve
+IP-CIDR6,2605:d580:1414:9000::/53,no-resolve
+IP-CIDR6,2605:d580:1414:9800::/54,no-resolve
+IP-CIDR6,2605:d580:1414:9c00::/58,no-resolve
+IP-CIDR6,2605:d580:1414:9c40::/59,no-resolve
+IP-CIDR6,2605:d580:1414:9c60::/60,no-resolve
+IP-CIDR6,2605:d580:1414:9c70::/62,no-resolve
+IP-CIDR6,2605:d580:1414:9c75::/64,no-resolve
+IP-CIDR6,2605:d580:1414:9c76::/63,no-resolve
+IP-CIDR6,2605:d580:1414:9c78::/61,no-resolve
+IP-CIDR6,2605:d580:1414:9c80::/57,no-resolve
+IP-CIDR6,2605:d580:1414:9d00::/56,no-resolve
+IP-CIDR6,2605:d580:1414:9e00::/55,no-resolve
 IP-CIDR6,2605:d580:1414::/57,no-resolve
+IP-CIDR6,2605:d580:1414:a000::/51,no-resolve
 IP-CIDR6,2605:d580:1414:a0::/60,no-resolve
 IP-CIDR6,2605:d580:1414:b0::/61,no-resolve
 IP-CIDR6,2605:d580:1414:b8::/63,no-resolve
 IP-CIDR6,2605:d580:1414:ba::/64,no-resolve
 IP-CIDR6,2605:d580:1414:bc::/62,no-resolve
+IP-CIDR6,2605:d580:1414:c000::/50,no-resolve
 IP-CIDR6,2605:d580:1414:c0::/58,no-resolve
 IP-CIDR6,2605:d580:1415::/48,no-resolve
 IP-CIDR6,2605:d580:1416::/48,no-resolve
