@@ -28,7 +28,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo-lite/facebook.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/facebook.list) | 127 | 0 | complete |
 | [geo-lite/github.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/github.list) | 64 | 0 | complete |
 | [geo-lite/github@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/github%40telemetry.list) | 4 | 0 | complete |
-| [geo-lite/google.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/google.list) | 1875 | 2 | partial |
+| [geo-lite/google.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/google.list) | 1876 | 2 | partial |
 | [geo-lite/google@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/google%40%21cn.list) | 7 | 0 | complete |
 | [geo-lite/google@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/google%40ads.list) | 55 | 0 | complete |
 | [geo-lite/google@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/google%40cn.list) | 124 | 2 | partial |
@@ -50,7 +50,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo-lite/proxy@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxy%40%21cn.list) | 7 | 0 | complete |
 | [geo-lite/proxy@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxy%40ads.list) | 53 | 0 | complete |
 | [geo-lite/proxy@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxy%40telemetry.list) | 6 | 0 | complete |
-| [geo-lite/proxymedia.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxymedia.list) | 2182 | 10 | partial |
+| [geo-lite/proxymedia.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxymedia.list) | 2183 | 10 | partial |
 | [geo-lite/proxymedia@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxymedia%40%21cn.list) | 41 | 0 | complete |
 | [geo-lite/proxymedia@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxymedia%40ads.list) | 9 | 0 | complete |
 | [geo-lite/proxymedia@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/proxymedia%40cn.list) | 103 | 2 | partial |
@@ -98,7 +98,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo-lite/geosite/ehentai.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/ehentai.list) | 8 | 0 | complete |
 | [geo-lite/geosite/github.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/github.list) | 64 | 0 | complete |
 | [geo-lite/geosite/github@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/github%40telemetry.list) | 4 | 0 | complete |
-| [geo-lite/geosite/google.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/google.list) | 968 | 2 | partial |
+| [geo-lite/geosite/google.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/google.list) | 969 | 2 | partial |
 | [geo-lite/geosite/google@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/google%40%21cn.list) | 7 | 0 | complete |
 | [geo-lite/geosite/google@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/google%40ads.list) | 55 | 0 | complete |
 | [geo-lite/geosite/google@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/google%40cn.list) | 124 | 2 | partial |
@@ -119,7 +119,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo-lite/geosite/proxy@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxy%40%21cn.list) | 7 | 0 | complete |
 | [geo-lite/geosite/proxy@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxy%40ads.list) | 53 | 0 | complete |
 | [geo-lite/geosite/proxy@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxy%40telemetry.list) | 6 | 0 | complete |
-| [geo-lite/geosite/proxymedia.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxymedia.list) | 2182 | 10 | partial |
+| [geo-lite/geosite/proxymedia.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxymedia.list) | 2183 | 10 | partial |
 | [geo-lite/geosite/proxymedia@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxymedia%40%21cn.list) | 41 | 0 | complete |
 | [geo-lite/geosite/proxymedia@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxymedia%40ads.list) | 9 | 0 | complete |
 | [geo-lite/geosite/proxymedia@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo-lite/geosite/proxymedia%40cn.list) | 103 | 2 | partial |
@@ -480,7 +480,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/aliyun@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/aliyun%40ads.list) | 9 | 0 | complete |
 | [geo/geosite/aliyun@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/aliyun%40telemetry.list) | 2 | 0 | complete |
 | [geo/geosite/aljazeera.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/aljazeera.list) | 7 | 0 | complete |
-| [geo/geosite/alphabet.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/alphabet.list) | 978 | 2 | partial |
+| [geo/geosite/alphabet.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/alphabet.list) | 979 | 2 | partial |
 | [geo/geosite/alphabet@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/alphabet%40%21cn.list) | 7 | 0 | complete |
 | [geo/geosite/alphabet@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/alphabet%40ads.list) | 55 | 0 | complete |
 | [geo/geosite/alphabet@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/alphabet%40cn.list) | 124 | 2 | partial |
@@ -604,7 +604,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/bilibili2.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/bilibili2.list) | 3 | 1 | partial |
 | [geo/geosite/bilibili@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/bilibili%40%21cn.list) | 4 | 0 | complete |
 | [geo/geosite/biliintl.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/biliintl.list) | 11 | 0 | complete |
-| [geo/geosite/binance.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/binance.list) | 45 | 0 | complete |
+| [geo/geosite/binance.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/binance.list) | 46 | 0 | complete |
 | [geo/geosite/bing.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/bing.list) | 41 | 0 | complete |
 | [geo/geosite/bing@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/bing%40ads.list) | 1 | 0 | complete |
 | [geo/geosite/bing@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/bing%40cn.list) | 8 | 0 | complete |
@@ -697,11 +697,11 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/category-ads@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ads%40%21cn.list) | 3 | 0 | complete |
 | [geo/geosite/category-ads@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ads%40ads.list) | 745 | 1 | partial |
 | [geo/geosite/category-ads@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ads%40telemetry.list) | 198 | 0 | complete |
-| [geo/geosite/category-ai-!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-%21cn.list) | 250 | 1 | partial |
+| [geo/geosite/category-ai-!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-%21cn.list) | 253 | 1 | partial |
 | [geo/geosite/category-ai-!cn@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-%21cn%40%21cn.list) | 7 | 0 | complete |
 | [geo/geosite/category-ai-!cn@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-%21cn%40ads.list) | 6 | 0 | complete |
 | [geo/geosite/category-ai-!cn@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-%21cn%40telemetry.list) | 9 | 0 | complete |
-| [geo/geosite/category-ai-chat-!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-chat-%21cn.list) | 250 | 1 | partial |
+| [geo/geosite/category-ai-chat-!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-chat-%21cn.list) | 253 | 1 | partial |
 | [geo/geosite/category-ai-chat-!cn@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-chat-%21cn%40%21cn.list) | 7 | 0 | complete |
 | [geo/geosite/category-ai-chat-!cn@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-chat-%21cn%40ads.list) | 6 | 0 | complete |
 | [geo/geosite/category-ai-chat-!cn@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ai-chat-%21cn%40telemetry.list) | 9 | 0 | complete |
@@ -738,21 +738,21 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/category-collaborate-cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-collaborate-cn.list) | 26 | 0 | complete |
 | [geo/geosite/category-communication.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-communication.list) | 160 | 0 | complete |
 | [geo/geosite/category-communication@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-communication%40ads.list) | 1 | 0 | complete |
-| [geo/geosite/category-companies.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-companies.list) | 8245 | 6 | partial |
+| [geo/geosite/category-companies.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-companies.list) | 8246 | 6 | partial |
 | [geo/geosite/category-companies@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-companies%40%21cn.list) | 16 | 0 | complete |
 | [geo/geosite/category-companies@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-companies%40ads.list) | 224 | 0 | complete |
 | [geo/geosite/category-companies@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-companies%40cn.list) | 845 | 4 | partial |
 | [geo/geosite/category-companies@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-companies%40telemetry.list) | 63 | 0 | complete |
 | [geo/geosite/category-consent-management.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-consent-management.list) | 14 | 0 | complete |
 | [geo/geosite/category-container.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-container.list) | 9 | 1 | partial |
-| [geo/geosite/category-cryptocurrency.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-cryptocurrency.list) | 247 | 0 | complete |
+| [geo/geosite/category-cryptocurrency.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-cryptocurrency.list) | 248 | 0 | complete |
 | [geo/geosite/category-cryptocurrency@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-cryptocurrency%40cn.list) | 1 | 0 | complete |
 | [geo/geosite/category-cryptocurrency@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-cryptocurrency%40telemetry.list) | 2 | 0 | complete |
 | [geo/geosite/category-ddns.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ddns.list) | 111 | 0 | complete |
 | [geo/geosite/category-dev-cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev-cn.list) | 149 | 0 | complete |
 | [geo/geosite/category-dev-cn@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev-cn%40ads.list) | 6 | 0 | complete |
 | [geo/geosite/category-dev-cn@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev-cn%40telemetry.list) | 1 | 0 | complete |
-| [geo/geosite/category-dev.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev.list) | 733 | 1 | partial |
+| [geo/geosite/category-dev.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev.list) | 735 | 1 | partial |
 | [geo/geosite/category-dev@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev%40ads.list) | 8 | 0 | complete |
 | [geo/geosite/category-dev@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev%40cn.list) | 25 | 0 | complete |
 | [geo/geosite/category-dev@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-dev%40telemetry.list) | 14 | 0 | complete |
@@ -778,8 +778,8 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/category-entertainment-cn@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment-cn%40ads.list) | 90 | 0 | complete |
 | [geo/geosite/category-entertainment-cn@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment-cn%40cn.list) | 0 | 1 | unsupported_only |
 | [geo/geosite/category-entertainment-cn@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment-cn%40telemetry.list) | 30 | 0 | complete |
-| [geo/geosite/category-entertainment-ru.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment-ru.list) | 36 | 0 | complete |
-| [geo/geosite/category-entertainment.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment.list) | 2182 | 10 | partial |
+| [geo/geosite/category-entertainment-ru.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment-ru.list) | 37 | 0 | complete |
+| [geo/geosite/category-entertainment.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment.list) | 2183 | 10 | partial |
 | [geo/geosite/category-entertainment@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment%40%21cn.list) | 41 | 0 | complete |
 | [geo/geosite/category-entertainment@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment%40ads.list) | 9 | 0 | complete |
 | [geo/geosite/category-entertainment@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-entertainment%40cn.list) | 103 | 2 | partial |
@@ -795,7 +795,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/category-food-cn@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-food-cn%40telemetry.list) | 4 | 0 | complete |
 | [geo/geosite/category-forums-ir.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-forums-ir.list) | 2 | 0 | complete |
 | [geo/geosite/category-forums-ru.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-forums-ru.list) | 11 | 0 | complete |
-| [geo/geosite/category-forums.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-forums.list) | 114 | 0 | complete |
+| [geo/geosite/category-forums.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-forums.list) | 115 | 0 | complete |
 | [geo/geosite/category-forums@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-forums%40ads.list) | 2 | 0 | complete |
 | [geo/geosite/category-forums@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-forums%40telemetry.list) | 1 | 0 | complete |
 | [geo/geosite/category-game-accelerator-cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-game-accelerator-cn.list) | 45 | 0 | complete |
@@ -868,7 +868,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/category-retail-ru.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-retail-ru.list) | 82 | 0 | complete |
 | [geo/geosite/category-retail-ru@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-retail-ru%40ads.list) | 3 | 0 | complete |
 | [geo/geosite/category-retail-ru@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-retail-ru%40telemetry.list) | 1 | 0 | complete |
-| [geo/geosite/category-ru.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ru.list) | 1178 | 0 | complete |
+| [geo/geosite/category-ru.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ru.list) | 1179 | 0 | complete |
 | [geo/geosite/category-ru@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ru%40ads.list) | 189 | 0 | complete |
 | [geo/geosite/category-ru@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ru%40cn.list) | 98 | 0 | complete |
 | [geo/geosite/category-ru@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/category-ru%40telemetry.list) | 50 | 0 | complete |
@@ -972,7 +972,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/clubhouse.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/clubhouse.list) | 3 | 0 | complete |
 | [geo/geosite/cmb.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/cmb.list) | 22 | 0 | complete |
 | [geo/geosite/cmb@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/cmb%40%21cn.list) | 2 | 0 | complete |
-| [geo/geosite/cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/cn.list) | 108691 | 3 | partial |
+| [geo/geosite/cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/cn.list) | 108629 | 3 | partial |
 | [geo/geosite/cn@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/cn%40ads.list) | 460 | 0 | complete |
 | [geo/geosite/cn@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/cn%40cn.list) | 76 | 3 | partial |
 | [geo/geosite/cn@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/cn%40telemetry.list) | 122 | 0 | complete |
@@ -1231,7 +1231,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/geetest.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/geetest.list) | 2 | 0 | complete |
 | [geo/geosite/gemfury.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/gemfury.list) | 6 | 0 | complete |
 | [geo/geosite/genotek-ru.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/genotek-ru.list) | 9 | 0 | complete |
-| [geo/geosite/geolocation-!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/geolocation-%21cn.list) | 26928 | 151 | partial |
+| [geo/geosite/geolocation-!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/geolocation-%21cn.list) | 26933 | 151 | partial |
 | [geo/geosite/geolocation-!cn@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/geolocation-%21cn%40%21cn.list) | 67 | 0 | complete |
 | [geo/geosite/geolocation-!cn@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/geolocation-%21cn%40ads.list) | 297 | 0 | complete |
 | [geo/geosite/geolocation-!cn@telemetry.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/geolocation-%21cn%40telemetry.list) | 88 | 0 | complete |
@@ -1274,8 +1274,8 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/golang.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/golang.list) | 8 | 0 | complete |
 | [geo/geosite/goodreads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/goodreads.list) | 2 | 0 | complete |
 | [geo/geosite/google-cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-cn.list) | 112 | 0 | complete |
-| [geo/geosite/google-deepmind.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-deepmind.list) | 58 | 0 | complete |
-| [geo/geosite/google-gemini.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-gemini.list) | 58 | 0 | complete |
+| [geo/geosite/google-deepmind.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-deepmind.list) | 61 | 0 | complete |
+| [geo/geosite/google-gemini.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-gemini.list) | 61 | 0 | complete |
 | [geo/geosite/google-play.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-play.list) | 8 | 2 | partial |
 | [geo/geosite/google-play@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-play%40cn.list) | 1 | 2 | partial |
 | [geo/geosite/google-registry-tld.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-registry-tld.list) | 20 | 0 | complete |
@@ -1283,7 +1283,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/google-scholar.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-scholar.list) | 76 | 0 | complete |
 | [geo/geosite/google-trust-services.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-trust-services.list) | 12 | 0 | complete |
 | [geo/geosite/google-trust-services@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google-trust-services%40cn.list) | 7 | 0 | complete |
-| [geo/geosite/google.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google.list) | 968 | 2 | partial |
+| [geo/geosite/google.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google.list) | 969 | 2 | partial |
 | [geo/geosite/google@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google%40%21cn.list) | 7 | 0 | complete |
 | [geo/geosite/google@ads.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google%40ads.list) | 55 | 0 | complete |
 | [geo/geosite/google@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/google%40cn.list) | 124 | 2 | partial |
@@ -1926,7 +1926,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/realitykings.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/realitykings.list) | 2 | 0 | complete |
 | [geo/geosite/realtype.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/realtype.list) | 2 | 0 | complete |
 | [geo/geosite/rebrandly.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/rebrandly.list) | 2 | 0 | complete |
-| [geo/geosite/reddit.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/reddit.list) | 12 | 0 | complete |
+| [geo/geosite/reddit.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/reddit.list) | 13 | 0 | complete |
 | [geo/geosite/redhat.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/redhat.list) | 2 | 0 | complete |
 | [geo/geosite/redis.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/redis.list) | 2 | 0 | complete |
 | [geo/geosite/redotpay.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/redotpay.list) | 5 | 0 | complete |
@@ -2260,7 +2260,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/vatsim.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/vatsim.list) | 25 | 0 | complete |
 | [geo/geosite/veet.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/veet.list) | 45 | 0 | complete |
 | [geo/geosite/veet@cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/veet%40cn.list) | 2 | 0 | complete |
-| [geo/geosite/vercel.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/vercel.list) | 32 | 0 | complete |
+| [geo/geosite/vercel.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/vercel.list) | 34 | 0 | complete |
 | [geo/geosite/verisign-pki.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/verisign-pki.list) | 50 | 0 | complete |
 | [geo/geosite/verisign.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/verisign.list) | 33 | 0 | complete |
 | [geo/geosite/verizon.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/verizon.list) | 15 | 0 | complete |
