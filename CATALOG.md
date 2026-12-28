@@ -2198,7 +2198,7 @@ ASN 分类见 manifest.json，路径为 `asn/AS编号.list`。
 | [geo/geosite/tongfang.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/tongfang.list) | 3 | 0 | complete |
 | [geo/geosite/tor.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/tor.list) | 3 | 0 | complete |
 | [geo/geosite/torproject.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/torproject.list) | 1 | 0 | complete |
-| [geo/geosite/tracker.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/tracker.list) | 242 | 0 | complete |
+| [geo/geosite/tracker.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/tracker.list) | 243 | 0 | complete |
 | [geo/geosite/tracker@!cn.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/tracker%40%21cn.list) | 11 | 0 | complete |
 | [geo/geosite/trackernetwork.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/trackernetwork.list) | 3 | 0 | complete |
 | [geo/geosite/trae.list](https://raw.githubusercontent.com/lucking7/surge-rules-dat/release/geo/geosite/trae.list) | 12 | 0 | complete |
