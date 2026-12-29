@@ -1,5 +1,5 @@
 {
-  "upstream_sha": "d2e804b9da5c4b468bac66973ce2a52682ca0e3b",
+  "upstream_sha": "dea562c6dce7f434e47d711b836a31a182daab65",
   "rules": [
     {
       "source": "geo-lite/geosite/cn.json",
@@ -38,6 +38,12 @@
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
+      "source": "geo-lite/geosite/github.json",
+      "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
       "source": "geo-lite/geosite/google.json",
       "field": "domain_regex",
       "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
@@ -59,6 +65,12 @@
       "source": "geo-lite/geosite/google@cn.json",
       "field": "domain_regex",
       "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/microsoft.json",
+      "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
@@ -119,6 +131,12 @@
       "source": "geo-lite/geosite/proxy.json",
       "field": "domain_regex",
       "value": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo-lite/geosite/proxy.json",
+      "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
@@ -382,6 +400,12 @@
     {
       "source": "geo/geosite/category-companies.json",
       "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/category-companies.json",
+      "field": "domain_regex",
       "value": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
@@ -425,6 +449,12 @@
       "source": "geo/geosite/category-dev.json",
       "field": "domain_regex",
       "value": ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/category-dev.json",
+      "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
@@ -2438,6 +2468,12 @@
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
+      "source": "geo/geosite/geolocation-!cn.json",
+      "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
       "source": "geo/geosite/geolocation-cn.json",
       "field": "domain_regex",
       "value": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
@@ -2471,6 +2507,12 @@
       "source": "geo/geosite/geolocation-cn@cn.json",
       "field": "domain_regex",
       "value": "^.+-mihayo\\.akamaized\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/github.json",
+      "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
@@ -2537,6 +2579,12 @@
       "source": "geo/geosite/kinopub.json",
       "field": "domain_regex",
       "value": "(\\w+)-static-[0-9]+\\.cdntogo\\.net$",
+      "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
+    },
+    {
+      "source": "geo/geosite/microsoft.json",
+      "field": "domain_regex",
+      "value": "^productionresultssa\\d+\\.blob\\.core\\.windows\\.net$",
       "reason": "Surge RULE-SET does not support DOMAIN-REGEX"
     },
     {
