@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/category-telemetry@telemetry.json
-# Status: complete; emitted: 239; unsupported: 0
+# Status: complete; emitted: 241; unsupported: 0
 DOMAIN,analytics-stage.wildberries.ru
 DOMAIN,analytics.mobile.yandex.net
 DOMAIN,analytics.wildberries.ru
@@ -9,7 +9,6 @@ DOMAIN,browser-intake-datadoghq.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,crashlyticsreports-pa.googleapis.com
-DOMAIN,dc.applicationinsights.azure.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,disney.my.sentry.io
 DOMAIN,error-tracking.megamarket.tech
@@ -18,7 +17,6 @@ DOMAIN,firebaselogging-pa.googleapis.com
 DOMAIN,firebaselogging.googleapis.com
 DOMAIN,incoming-telemetry.thunderbird.net
 DOMAIN,incoming.telemetry.mozilla.org
-DOMAIN,live.applicationinsights.azure.com
 DOMAIN,log-sdk.gifshow.com
 DOMAIN,log.strm.yandex.ru
 DOMAIN,log3-applog-hl.fqnovel.com
@@ -63,6 +61,8 @@ DOMAIN,stats.dev.telega.info
 DOMAIN,stats.rustore.ru
 DOMAIN,stats.telega.info
 DOMAIN,stats.vk-portal.net
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
 DOMAIN,tracing-http.megamarket.tech
 DOMAIN,update.crashlytics.com
 DOMAIN,web-analytics.wildberries.ru
@@ -88,8 +88,10 @@ DOMAIN-SUFFIX,alog.umeng.com
 DOMAIN-SUFFIX,alog.umengcloud.com
 DOMAIN-SUFFIX,alogs.umeng.com
 DOMAIN-SUFFIX,alogus.umeng.com
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
 DOMAIN-SUFFIX,analytics.163.com
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.vpc.duolingo.com
 DOMAIN-SUFFIX,api-secure.amplitude.com
 DOMAIN-SUFFIX,api-secure.eu.amplitude.com
@@ -98,6 +100,7 @@ DOMAIN-SUFFIX,api-sr.eu.amplitude.com
 DOMAIN-SUFFIX,api.amplitude.com
 DOMAIN-SUFFIX,api.eu.amplitude.com
 DOMAIN-SUFFIX,api2.amplitude.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
 DOMAIN-SUFFIX,applicationinsights.io
 DOMAIN-SUFFIX,applicationinsights.net
 DOMAIN-SUFFIX,applogcdn.com
@@ -159,7 +162,6 @@ DOMAIN-SUFFIX,h-adashx.ut.youku.com
 DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
 DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,ifacelog.iqiyi.com
-DOMAIN-SUFFIX,in.applicationinsights.azure.com
 DOMAIN-SUFFIX,insights-collector.gog.com
 DOMAIN-SUFFIX,lab.amplitude.com
 DOMAIN-SUFFIX,lab.eu.amplitude.com
