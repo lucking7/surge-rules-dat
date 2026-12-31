@@ -1,6 +1,6 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/rs.json
-# Status: complete; emitted: 1444; unsupported: 0
+# Status: complete; emitted: 1460; unsupported: 0
 IP-CIDR,100.43.64.0/19,no-resolve
 IP-CIDR,104.239.6.0/23,no-resolve
 IP-CIDR,104.28.106.199/32,no-resolve
@@ -480,8 +480,7 @@ IP-CIDR,188.255.141.0/24,no-resolve
 IP-CIDR,188.255.142.0/23,no-resolve
 IP-CIDR,188.255.144.0/23,no-resolve
 IP-CIDR,188.255.147.0/24,no-resolve
-IP-CIDR,188.255.149.0/24,no-resolve
-IP-CIDR,188.255.150.0/23,no-resolve
+IP-CIDR,188.255.148.0/22,no-resolve
 IP-CIDR,188.255.152.0/22,no-resolve
 IP-CIDR,188.255.158.0/23,no-resolve
 IP-CIDR,188.255.160.0/23,no-resolve
@@ -698,7 +697,6 @@ IP-CIDR,38.180.239.0/24,no-resolve
 IP-CIDR,38.244.190.0/24,no-resolve
 IP-CIDR,45.10.48.0/22,no-resolve
 IP-CIDR,45.11.107.153/32,no-resolve
-IP-CIDR,45.13.26.0/24,no-resolve
 IP-CIDR,45.130.112.0/24,no-resolve
 IP-CIDR,45.131.163.0/24,no-resolve
 IP-CIDR,45.140.145.0/24,no-resolve
@@ -1443,5 +1441,23 @@ IP-CIDR6,2a13:9500:1e4:3a9::/64,no-resolve
 IP-CIDR6,2a13:9500:1e4:3ac::/64,no-resolve
 IP-CIDR6,2a13:a400::/29,no-resolve
 IP-CIDR6,2a14:1d80::/29,no-resolve
-IP-CIDR6,2a14:2300::/29,no-resolve
+IP-CIDR6,2a14:2300:1000::/36,no-resolve
+IP-CIDR6,2a14:2300:100::/40,no-resolve
+IP-CIDR6,2a14:2300:10::/44,no-resolve
+IP-CIDR6,2a14:2300:2000::/35,no-resolve
+IP-CIDR6,2a14:2300:200::/39,no-resolve
+IP-CIDR6,2a14:2300:20::/43,no-resolve
+IP-CIDR6,2a14:2300:2::/47,no-resolve
+IP-CIDR6,2a14:2300:4000::/34,no-resolve
+IP-CIDR6,2a14:2300:400::/38,no-resolve
+IP-CIDR6,2a14:2300:40::/42,no-resolve
+IP-CIDR6,2a14:2300:4::/46,no-resolve
+IP-CIDR6,2a14:2300:8000::/33,no-resolve
+IP-CIDR6,2a14:2300:800::/37,no-resolve
+IP-CIDR6,2a14:2300:80::/41,no-resolve
+IP-CIDR6,2a14:2300:8::/45,no-resolve
+IP-CIDR6,2a14:2300::/48,no-resolve
+IP-CIDR6,2a14:2301::/32,no-resolve
+IP-CIDR6,2a14:2302::/31,no-resolve
+IP-CIDR6,2a14:2304::/30,no-resolve
 IP-CIDR6,2a14:bf80::/29,no-resolve
