@@ -1,11 +1,10 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS197537.json
-# Status: complete; emitted: 138; unsupported: 0
+# Status: complete; emitted: 131; unsupported: 0
 IP-CIDR,103.120.204.0/24,no-resolve
 IP-CIDR,103.120.67.0/24,no-resolve
 IP-CIDR,103.131.66.0/23,no-resolve
 IP-CIDR,103.148.242.0/23,no-resolve
-IP-CIDR,103.159.81.0/24,no-resolve
 IP-CIDR,103.168.154.0/23,no-resolve
 IP-CIDR,103.196.172.0/23,no-resolve
 IP-CIDR,103.224.92.0/24,no-resolve
@@ -48,10 +47,10 @@ IP-CIDR,149.88.188.0/24,no-resolve
 IP-CIDR,149.88.190.0/23,no-resolve
 IP-CIDR,149.88.203.0/24,no-resolve
 IP-CIDR,149.88.210.0/24,no-resolve
-IP-CIDR,149.88.212.0/24,no-resolve
-IP-CIDR,149.88.216.0/24,no-resolve
+IP-CIDR,149.88.212.0/23,no-resolve
+IP-CIDR,149.88.216.0/23,no-resolve
 IP-CIDR,149.88.219.0/24,no-resolve
-IP-CIDR,149.88.220.0/24,no-resolve
+IP-CIDR,149.88.220.0/23,no-resolve
 IP-CIDR,150.107.30.0/24,no-resolve
 IP-CIDR,151.158.225.0/24,no-resolve
 IP-CIDR,151.242.112.0/24,no-resolve
@@ -78,9 +77,11 @@ IP-CIDR,206.237.64.0/24,no-resolve
 IP-CIDR,206.237.66.0/24,no-resolve
 IP-CIDR,206.237.70.0/24,no-resolve
 IP-CIDR,206.237.72.0/24,no-resolve
+IP-CIDR,206.237.75.0/24,no-resolve
 IP-CIDR,206.237.83.0/24,no-resolve
 IP-CIDR,206.237.84.0/22,no-resolve
 IP-CIDR,206.237.88.0/22,no-resolve
+IP-CIDR,206.237.93.0/24,no-resolve
 IP-CIDR,209.33.178.0/24,no-resolve
 IP-CIDR,212.116.241.0/24,no-resolve
 IP-CIDR,212.87.217.0/24,no-resolve
@@ -121,21 +122,13 @@ IP-CIDR,96.62.11.0/24,no-resolve
 IP-CIDR,96.62.18.0/24,no-resolve
 IP-CIDR,96.62.22.0/24,no-resolve
 IP-CIDR6,2a04:dc80::/29,no-resolve
-IP-CIDR6,2a06:5fc5::/32,no-resolve
 IP-CIDR6,2a06:cac4::/30,no-resolve
 IP-CIDR6,2a0d:b141::/32,no-resolve
-IP-CIDR6,2a10:b43::/32,no-resolve
 IP-CIDR6,2a10:bc43::/32,no-resolve
 IP-CIDR6,2a10:dec1::/32,no-resolve
 IP-CIDR6,2a10:dec2::/31,no-resolve
 IP-CIDR6,2a10:dec4::/30,no-resolve
 IP-CIDR6,2a11:c947::/32,no-resolve
 IP-CIDR6,2a12:5f45::/32,no-resolve
-IP-CIDR6,2a13:97c4::/30,no-resolve
 IP-CIDR6,2a13:a744::/30,no-resolve
-IP-CIDR6,2a13:b4c7::/32,no-resolve
-IP-CIDR6,2a13:b9c1::/32,no-resolve
-IP-CIDR6,2a13:c343::/32,no-resolve
-IP-CIDR6,2a13:d2c1::/32,no-resolve
-IP-CIDR6,2a14:42c7::/32,no-resolve
-IP-CIDR6,2a14:68c5::/32,no-resolve
+IP-CIDR6,2a13:df43::/32,no-resolve

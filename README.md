@@ -70,9 +70,9 @@ GitHub Actions 每 6 小时检查并重新生成，也支持手动运行；GitHu
 
 ## 当前快照
 
-上游 commit：[`056e7c754046`](https://github.com/MetaCubeX/meta-rules-dat/commit/056e7c7540466b1f6805ba7e364d5eadfb32f860)。
+上游 commit：[`3253738d2a21`](https://github.com/MetaCubeX/meta-rules-dat/commit/3253738d2a21592cad028926f691a98db37dde92)。
 
-共 86,551 个规则集，输出 2,420,681 条规则，另有 448 条正则记录无法用于 Surge RULE-SET。
+共 86,615 个规则集，输出 2,420,457 条规则，另有 448 条正则记录无法用于 Surge RULE-SET。
 
 额外提供 62 个 `geo-lite/<分类>.list` 合并入口。合并入口是已有规则的并集，不重复计入上游规则统计。
 

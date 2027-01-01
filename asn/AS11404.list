@@ -1,9 +1,11 @@
 # Generated Surge RULE-SET. No policy is embedded.
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/asn/AS11404.json
-# Status: complete; emitted: 1371; unsupported: 0
+# Status: complete; emitted: 1385; unsupported: 0
 IP-CIDR,103.105.164.0/24,no-resolve
 IP-CIDR,103.216.196.0/24,no-resolve
 IP-CIDR,104.140.158.0/23,no-resolve
+IP-CIDR,104.140.181.0/24,no-resolve
+IP-CIDR,104.140.217.0/24,no-resolve
 IP-CIDR,104.140.218.0/23,no-resolve
 IP-CIDR,104.140.38.0/23,no-resolve
 IP-CIDR,104.140.6.0/24,no-resolve
@@ -22,6 +24,7 @@ IP-CIDR,104.202.0.0/18,no-resolve
 IP-CIDR,104.202.104.0/22,no-resolve
 IP-CIDR,104.202.112.0/20,no-resolve
 IP-CIDR,104.202.64.0/19,no-resolve
+IP-CIDR,104.206.134.0/23,no-resolve
 IP-CIDR,104.206.198.0/23,no-resolve
 IP-CIDR,104.206.20.0/23,no-resolve
 IP-CIDR,104.206.216.0/23,no-resolve
@@ -282,9 +285,11 @@ IP-CIDR,104.220.95.64/26,no-resolve
 IP-CIDR,104.220.95.8/30,no-resolve
 IP-CIDR,104.220.96.0/21,no-resolve
 IP-CIDR,107.158.112.0/23,no-resolve
-IP-CIDR,107.158.17.0/24,no-resolve
+IP-CIDR,107.158.132.0/24,no-resolve
+IP-CIDR,107.158.16.0/23,no-resolve
 IP-CIDR,107.158.180.0/24,no-resolve
-IP-CIDR,107.158.208.0/24,no-resolve
+IP-CIDR,107.158.208.0/23,no-resolve
+IP-CIDR,107.158.224.0/24,no-resolve
 IP-CIDR,107.158.29.0/24,no-resolve
 IP-CIDR,107.158.56.0/23,no-resolve
 IP-CIDR,107.158.88.0/23,no-resolve
@@ -444,7 +449,7 @@ IP-CIDR,16.225.160.0/19,no-resolve
 IP-CIDR,16.226.0.0/16,no-resolve
 IP-CIDR,162.141.184.0/23,no-resolve
 IP-CIDR,162.141.186.0/24,no-resolve
-IP-CIDR,162.141.188.0/24,no-resolve
+IP-CIDR,162.141.188.0/22,no-resolve
 IP-CIDR,162.208.40.0/22,no-resolve
 IP-CIDR,162.246.92.0/22,no-resolve
 IP-CIDR,162.248.200.0/21,no-resolve
@@ -457,6 +462,7 @@ IP-CIDR,167.148.94.0/24,no-resolve
 IP-CIDR,170.130.10.0/23,no-resolve
 IP-CIDR,170.130.146.0/23,no-resolve
 IP-CIDR,170.130.240.0/23,no-resolve
+IP-CIDR,170.130.250.0/23,no-resolve
 IP-CIDR,170.130.81.0/24,no-resolve
 IP-CIDR,172.92.128.0/17,no-resolve
 IP-CIDR,172.92.32.0/19,no-resolve
@@ -468,7 +474,10 @@ IP-CIDR,173.213.120.0/24,no-resolve
 IP-CIDR,173.213.86.0/23,no-resolve
 IP-CIDR,173.213.90.0/24,no-resolve
 IP-CIDR,173.213.96.0/22,no-resolve
+IP-CIDR,173.232.123.0/24,no-resolve
 IP-CIDR,173.232.136.0/23,no-resolve
+IP-CIDR,173.232.27.0/24,no-resolve
+IP-CIDR,173.232.60.0/24,no-resolve
 IP-CIDR,173.232.80.0/23,no-resolve
 IP-CIDR,173.44.182.0/23,no-resolve
 IP-CIDR,174.127.128.0/23,no-resolve
@@ -490,7 +499,6 @@ IP-CIDR,174.127.196.0/24,no-resolve
 IP-CIDR,174.127.199.0/24,no-resolve
 IP-CIDR,174.127.200.0/21,no-resolve
 IP-CIDR,174.127.216.0/21,no-resolve
-IP-CIDR,185.219.127.0/24,no-resolve
 IP-CIDR,192.175.24.0/21,no-resolve
 IP-CIDR,192.92.0.0/21,no-resolve
 IP-CIDR,194.187.208.0/24,no-resolve
@@ -782,16 +790,20 @@ IP-CIDR,50.118.175.0/24,no-resolve
 IP-CIDR,50.118.217.0/24,no-resolve
 IP-CIDR,50.2.107.0/24,no-resolve
 IP-CIDR,50.2.132.0/23,no-resolve
+IP-CIDR,50.2.138.0/23,no-resolve
 IP-CIDR,50.2.16.0/24,no-resolve
+IP-CIDR,50.3.102.0/24,no-resolve
 IP-CIDR,50.3.110.0/23,no-resolve
 IP-CIDR,50.3.116.0/24,no-resolve
-IP-CIDR,50.3.177.0/24,no-resolve
+IP-CIDR,50.3.168.0/24,no-resolve
+IP-CIDR,50.3.176.0/23,no-resolve
 IP-CIDR,50.3.181.0/24,no-resolve
 IP-CIDR,50.3.191.0/24,no-resolve
 IP-CIDR,50.3.192.0/22,no-resolve
 IP-CIDR,50.3.200.0/24,no-resolve
 IP-CIDR,50.3.224.0/24,no-resolve
 IP-CIDR,50.3.243.0/24,no-resolve
+IP-CIDR,50.3.48.0/23,no-resolve
 IP-CIDR,51.241.166.0/24,no-resolve
 IP-CIDR,51.241.211.0/24,no-resolve
 IP-CIDR,57.132.0.0/17,no-resolve
@@ -1334,6 +1346,8 @@ IP-CIDR,82.24.49.0/24,no-resolve
 IP-CIDR,82.24.53.0/24,no-resolve
 IP-CIDR,82.24.56.0/24,no-resolve
 IP-CIDR,82.24.62.0/24,no-resolve
+IP-CIDR,82.27.69.0/24,no-resolve
+IP-CIDR,82.27.79.0/24,no-resolve
 IP-CIDR,82.29.22.0/24,no-resolve
 IP-CIDR,82.29.24.0/23,no-resolve
 IP-CIDR,82.29.66.0/24,no-resolve
